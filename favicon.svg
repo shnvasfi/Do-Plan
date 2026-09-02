@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#18263a"/><stop offset="1" stop-color="#0b141e"/>
+    </linearGradient>
+    <linearGradient id="ftop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7ed6ff"/><stop offset="1" stop-color="#4ab1f6"/>
+    </linearGradient>
+    <linearGradient id="fleft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3c96e0"/><stop offset="1" stop-color="#266db2"/>
+    </linearGradient>
+    <linearGradient id="fright" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2978be"/><stop offset="1" stop-color="#164e82"/>
+    </linearGradient>
+    <radialGradient id="shad" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#000" stop-opacity="0.45"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="100" height="100" rx="23" fill="url(#bg)"/>
+  <ellipse cx="50" cy="82" rx="24" ry="8" fill="url(#shad)"/>
+  <polygon points="50,18 79,35 50,52 21,35" fill="url(#ftop)"/>
+  <polygon points="21,35 50,52 50,83 21,66" fill="url(#fleft)"/>
+  <polygon points="79,35 50,52 50,83 79,66" fill="url(#fright)"/>
+  <g fill="none" stroke="#96dcff" stroke-opacity="0.55" stroke-width="0.7">
+    <path d="M50,18 L21,35 M50,18 L79,35 M21,35 L50,52 M79,35 L50,52 M50,52 L50,83"/>
+  </g>
+  <polygon points="50,18 79,35 79,66 50,83 21,66 21,35" fill="none" stroke="#7ecdff" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>
