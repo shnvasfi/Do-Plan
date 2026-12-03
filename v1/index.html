@@ -1,0 +1,1342 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DO_Plan — Yerleşim Planı</title>
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAHEElEQVR4nK2Xa2xcRxXHf2fu3H14ba/jOCZJoyZpEpCKGxKS0FeaVALxFAIkWqGqlSqqtsA3KiQ+8BmBkOBbhYhaEK1AQlAQ5QsqQqBC2qZqZJqkcZK6IWmeTex47V17H/fOOXy4125sr5tIdFajuxrNmfOfc/7nMQIAD0Tw+7Bhw13lTsWecGYPqTEiWBkQ/r9hQENExgye69Nrz4yPj7eBCAgCOEDX3rZzt3l/wEm000wxs1z2wxiCiIAIpno4mD0+Mf7GKOAEYM22PTscclBEejSkAUFAnHwIEN4/wxQw53ykprMEvfvK6cNHZd2uXT1pzQ4550dMQ4IQ3/ThzgGCabh5REYiLopV02N+QO70Ycoed1E0YpoEkPhmrpwphnZjBguBYm8/4qKbBRKbJqlzfiRMhce9mT6CiZkhNzK4iCAuotNsoGnClns/S8/Aak78/c8ks3WKfVUww1RvBMJhamb6iAxt3tESkeINJaKItNOmM9dg7ce2s+cb32LdyG6cd8ycP8uh3/6c04f+gY9j4nIF1XBDAplZW4Y27/jAbc5FqAZajRrV4VvY9fVvsnX/l0gxkhDADAdUeno5P/oKr/3maa6Mv0Wxt0rkYzR8sFtkaPMnugIQcSBCqzFNoVhm5AsPsP3LDyOVfuaac5T6V1Go9AGQNOeYm7pKT6lEwcHYS3/i8B+eZbY2QblvYD78VgCwaftyAOJI201CmrD1ns+w+8Enqdyyiel6najUS7l/VW5CXQy2XiOp16gOVAnTk4y+8CzHXvojIBRKPQv7F6lavQSAiBCSDgPrb+XeR7/L0O17mK43SMVTXrUGF0XYvFklT5JmOe4IM2Vu6iouaTG4ehX1syd4+cBPuPLOGL5QzBPc9QA23rEEgCNpzfK1Hz2PH96UNNpNV169PnKRvy7MVsrOORDJgDQnL4Qiom7mSvzC9x8iLlWWWcEvRWQomTJl7K13o97hDe24TyUqaDGYEzQgXQJWILudc3gv1plttd8dn7SZS+8Wd96+Buc9arpgrQUA3WIlQ2l4H7uJK7XyTK2RDn2k2uxfU/XmfEFTRRbJGYYQxTESks65k++k50+eLjSbbb+qGmckNEW61Bf/QbGqISAoGoK/dG7C165OdwbXDzZL1f44mPMWAobhfIx3hNr5i51zx8dcfWqmJyoUiCKwNM10rlDbvHWzANmqmaIh4MjKVrPZKVwYv6h9/bVOdf1wIqVSUcRJe3q6fWbsuE2cv1QkilzkHaYJmqaYRgsnWhcUfqlPch9kH1UsBHS+pAmAuOlao1SfbqSDawdbrXrNLoyNFdM0+CiOEQKa5jwJKab2/pndXLDMAgbza6oB04AtSWYCBBNfuzhhtYunLEmD95HD0iSTFLAFANdb9WY5ML9PNedB9y3EES6KILQJJov3CaimoG7xmUtGdxdgqKaERLMtXQqLAeYMTZOMJ3Z9XBhOBDEjTTpoSPPl5SicseQnhoZAuW+AUkFoXL2c+zEDpRrenyFkZg7JookpqoHGxCV6egqU+1ehIcVkmTbcAjnyKWTkO/Lic+zcvZXtOzbTmjzP3HSNrPvRXGkOQAOmae7vjCytmRrtqcvs2fcp9n5uP0f+8hwWNHPRUn3967YtM66Ioz07w8D6jex77CnWjOzl+Ogpzv73MoW+QeJiCQ0B713SuHzK5hrNgo89SbtFuz7Flts/yu779zL1zij//uXPmDw7TrG3mie4xYyS/rVbu6YiF0Uk7RZJc44td+3n3kefQivr+M+rb3JtqklpYIhi0SeNS6esUW8U2jPXGFzdz91f/DwVn/DKr37KqX/9jbjcQ1wqr9gXSP/aLSvnQnGIQHNmCnHCJ7/yMLse/DbvTbR587U3IS4njYtvW2e2Vtj96fvZ9vFtHH3x1xz63QFCklCuDua8W7lFk77h22YR6VmpfzINWUZMOzRr16iu28C+x77Hpr1f5cSRU2Hu2kW945674qvHDvLPAz9m8sxJytUhXFxAxCEuWkk1mM1J7/DmwyJuZx4jbon6nGwJGlLECWm7TdKcYePO+9j35A8o9PTy8i9+yNsH/4ovVojLZUwNF3lcFCNRRJfyrSBiZm9I75qN3xHnn7aMwsvgmmrG8jwrZp5xtBrTuMgjzhE6bUp91YW0Ky7Kp19o4ZeMVMR5s/CksHVrsbeWvC5RtN1UE1j+MDFTMM3AmAGKiMvXM0AZw13eurucP12VJ+JcbKqjjVtX3ykAleHb7sD0VRGpmGmau8JdbzjLikTW96/Al+xFJyD5/wXZebNjkr1g3hOV/fXJMycd4GavnD5qZveZhVHBeRDH4nyRVZdcgeS3WzqzHjGrRItlM8cIEpnq6yj31yfPnLz+khEQ2LChXGnJEyAPYYwgfGjPc+CYmDzfmDz7DJDM6/wf27Yc0l5WcCgAAAAASUVORK5CYII=">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0f141b; --panel:#161d27; --panel2:#1d2735; --line:#2a3646;
+    --txt:#e7edf5; --muted:#8fa0b5; --accent:#3da9fc; --accent2:#2b7fd4;
+    --ok:#37d67a; --warn:#f0a63a;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;height:100%;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--txt);overflow:hidden;}
+  button{font-family:inherit;cursor:pointer;}
+
+  #welcome{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;background:radial-gradient(1200px 600px at 50% -10%, #1c2b45 0%, #0d1220 55%, #080b12 100%);transition:opacity .6s ease;}
+  #welcome .logo{display:flex;align-items:center;gap:18px;margin-bottom:10px;}
+  #welcome .mark{width:92px;height:92px;}
+  #welcome h1{font-size:64px;letter-spacing:2px;margin:0;font-weight:800;background:linear-gradient(90deg,#7cc4ff,#3da9fc,#2b7fd4);-webkit-background-clip:text;background-clip:text;color:transparent;}
+  #welcome .ver{color:#5a86b8;font-size:13px;letter-spacing:2px;margin:2px 0 4px;text-transform:uppercase;}
+  #welcome .tag{color:var(--muted);font-size:18px;margin:6px 0 6px;letter-spacing:.5px;}
+  #welcome .sub{color:#61738c;font-size:14px;max-width:520px;line-height:1.6;margin-bottom:34px;}
+  #welcome .start{padding:15px 40px;font-size:17px;font-weight:600;border:none;border-radius:40px;color:#04121f;background:linear-gradient(90deg,#7cc4ff,#3da9fc);box-shadow:0 8px 30px rgba(61,169,252,.35);transition:transform .15s ease, box-shadow .15s ease;}
+  #welcome .start:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(61,169,252,.5);}
+  #welcome .hint{margin-top:22px;color:#54657c;font-size:12px;letter-spacing:1px;text-transform:uppercase;}
+  #welcome .sig{position:absolute;right:30px;bottom:18px;font-family:'Dancing Script','Snell Roundhand','Segoe Script',cursive;font-size:20px;color:rgba(210,224,244,0.34);transform:rotate(-4deg);pointer-events:none;user-select:none;}
+  .pulse{animation:pulse 2.4s ease-in-out infinite;}
+  @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+
+  #app{position:fixed;inset:0;display:none;grid-template-columns:400px 1fr;grid-template-rows:56px 1fr;}
+  #app.collapsed{grid-template-columns:0 1fr;}
+  #app.collapsed aside{display:none;}
+  #reopenTab{display:none;position:fixed;left:0;top:56px;bottom:0;width:34px;z-index:30;background:linear-gradient(180deg,#25405f,#1d2735);border-right:1px solid var(--accent);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#7cc4ff;}
+  #reopenTab:hover{background:linear-gradient(180deg,#2f5987,#243244);}
+  #reopenTab .rt-ar{font-size:16px;}
+  #reopenTab .rt-tx{writing-mode:vertical-rl;text-orientation:mixed;font-size:11px;letter-spacing:2px;font-weight:700;color:#9fc3ee;}
+  header{grid-column:1 / span 2;display:flex;align-items:center;gap:14px;padding:0 16px;background:var(--panel);border-bottom:1px solid var(--line);}
+  header .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:1px;font-size:18px;}
+  header .brand small{color:var(--muted);font-weight:500;letter-spacing:.5px;font-size:12px;}
+  header .spacer{flex:1;}
+  header .tbtn{background:var(--panel2);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:13px;}
+  header .tbtn:hover{border-color:var(--accent);}
+  .views{display:flex;gap:2px;margin-left:8px;}
+  .views button{padding:7px 9px;font-size:11px;border-radius:6px;background:var(--panel2);color:var(--txt);border:1px solid var(--line);cursor:pointer;font-family:inherit;}
+  .views button:hover{border-color:var(--accent);}
+
+  aside{background:var(--panel);border-right:1px solid var(--line);overflow-y:auto;padding:14px;grid-column:1;grid-row:2;}
+  .card{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:14px;}
+  .card h3{margin:0 0 12px;font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(--accent);display:flex;align-items:center;gap:8px;}
+  .card h3 .num{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:var(--accent);color:#04121f;font-size:12px;font-weight:800;}
+  .row{display:flex;gap:10px;margin-bottom:10px;}
+  .fld{flex:1;}
+  label{display:block;font-size:11px;color:var(--muted);margin-bottom:5px;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .row{align-items:flex-end;}
+  input[type=text],input[type=number],select{width:100%;background:#0f151d;border:1px solid var(--line);border-radius:8px;color:var(--txt);padding:9px 10px;font-size:14px;outline:none;}
+  input:focus,select:focus{border-color:var(--accent);}
+  .btn{width:100%;padding:11px;border:none;border-radius:9px;font-size:14px;font-weight:600;color:#04121f;background:linear-gradient(90deg,#7cc4ff,#3da9fc);}
+  .btn:hover{filter:brightness(1.05);}
+  .btn.sec{background:var(--panel);color:var(--txt);border:1px solid var(--line);}
+  .btn.sec:hover{border-color:var(--accent);}
+  .btn.mini{width:auto;padding:8px 10px;font-size:12px;}
+  .btnrow{display:flex;gap:8px;}
+  .hint2{font-size:11px;color:var(--muted);line-height:1.5;margin-top:6px;}
+  .list{margin-top:6px;}
+  .item{display:flex;align-items:center;gap:8px;background:#0f151d;border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:6px;font-size:13px;cursor:pointer;}
+  .item .dot{width:12px;height:12px;border-radius:3px;flex:0 0 auto;}
+  .item .nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .item .sz{color:var(--muted);font-size:11px;}
+  .item button{background:none;border:none;color:#e06a6a;font-size:16px;line-height:1;cursor:pointer;}
+  .item.sel{outline:2px solid var(--accent);}
+  .badge{display:inline-block;background:#243044;color:var(--ok);border:1px solid var(--line);border-radius:6px;padding:2px 8px;font-size:10px;letter-spacing:.5px;}
+  .matHead{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#25405f;border:1px solid var(--line);border-radius:8px;padding:8px 8px 8px 12px;}
+  .matHead span{font-weight:700;color:#fff;font-size:14px;letter-spacing:.3px;}
+  .matHead button{margin:0;width:auto;padding:9px 18px;}
+  .acc{border:1px solid var(--line);border-radius:8px;margin-bottom:8px;overflow:hidden;}
+  .accHead{display:flex;align-items:stretch;cursor:pointer;}
+  .accHead .accTitle{background:#2b4a6d;color:#fff;padding:9px 11px;font-weight:600;font-size:12px;display:flex;align-items:center;}
+  .accHead .accName{flex:1;padding:9px 11px;color:#e7edf5;font-size:13px;background:#3a5f86;display:flex;align-items:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .accHead .accArrow{padding:9px 12px;color:#cbd8e6;background:#3a5f86;display:flex;align-items:center;border-left:1px solid #4a729c;}
+  .acc.open .accName,.acc.open .accArrow,.acc.open .accDel{background:#4a729c;}
+  .accHead .accDel{background:#3a5f86;border:none;color:#ffb4b4;font-size:16px;line-height:1;padding:0 12px;cursor:pointer;display:flex;align-items:center;}
+  .accHead .accDot{width:13px;height:13px;border-radius:3px;flex:0 0 auto;margin-right:8px;}
+  .accBody{padding:12px;background:var(--panel2);border-top:1px solid var(--line);}
+  .orow{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#0f151d;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin-bottom:8px;}
+  .orow>label{margin:0;color:var(--txt);font-size:12px;white-space:normal;flex:1;}
+  .orow>select,.orow .octl{flex:0 0 55%;}
+  .toggle{display:flex;gap:8px;}
+  .toggle button{flex:1;padding:8px;border-radius:8px;border:1px solid var(--line);background:#0f151d;color:var(--muted);font-size:12px;}
+  .toggle button.on{background:var(--accent);color:#04121f;border-color:var(--accent);font-weight:700;}
+
+  main{position:relative;grid-column:2;grid-row:2;}
+  #view{width:100%;height:100%;display:block;}
+  #hud{position:absolute;left:14px;bottom:14px;background:rgba(15,20,27,.82);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:12px;color:var(--muted);line-height:1.7;pointer-events:none;}
+  #hud b{color:var(--txt);}
+  #viewhelp{position:absolute;right:14px;top:14px;background:rgba(15,20,27,.82);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:11px;color:var(--muted);}
+  .kbd{background:#0f151d;border:1px solid var(--line);border-radius:4px;padding:1px 6px;color:var(--txt);}
+  #loading{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:rgba(8,11,18,.75);z-index:5;color:var(--txt);font-size:15px;flex-direction:column;gap:14px;}
+  .spin{width:42px;height:42px;border:4px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:sp 1s linear infinite;}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  #errBanner{display:none;position:fixed;left:0;right:0;bottom:0;z-index:99;background:#3a1720;color:#ffd0d0;border-top:2px solid #e06a6a;padding:12px 18px;font-size:13px;line-height:1.5;}
+  #dimMenu{display:none;position:fixed;z-index:80;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,.45);min-width:160px;}
+  #dimMenu button{display:block;width:100%;text-align:left;background:none;border:1px solid transparent;color:var(--txt);padding:9px 12px;border-radius:6px;font-size:13px;cursor:pointer;margin-bottom:2px;}
+  #dimMenu button:hover{background:var(--panel2);}
+  #dragTip{display:none;position:fixed;z-index:60;background:#0f141b;color:#e7edf5;border:1px solid var(--accent);border-radius:6px;padding:4px 9px;font-size:12px;font-weight:600;pointer-events:none;box-shadow:0 3px 12px rgba(0,0,0,.4);}
+</style>
+</head>
+<body>
+
+<!-- ================= WELCOME ================= -->
+<div id="welcome">
+  <div class="logo">
+    <svg class="mark" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7cc4ff"/><stop offset="1" stop-color="#2b7fd4"/></linearGradient></defs>
+      <path d="M50 8 L88 30 L88 70 L50 92 L12 70 L12 30 Z" stroke="url(#g1)" stroke-width="3" fill="rgba(61,169,252,.08)"/>
+      <path d="M50 8 L88 30 L50 52 L12 30 Z" fill="url(#g1)" opacity=".55"/>
+      <path d="M50 52 L50 92" stroke="url(#g1)" stroke-width="3"/>
+      <path d="M50 52 L88 30" stroke="url(#g1)" stroke-width="1.5" opacity=".6"/>
+      <path d="M50 52 L12 30" stroke="url(#g1)" stroke-width="1.5" opacity=".6"/>
+    </svg>
+    <h1>DO_Plan</h1>
+  </div>
+  <div class="ver">sürüm 1.7</div>
+  <div class="tag">Ölç · Yerleştir · Planla</div>
+  <div class="sub">Kendi ölçülerinde bir alan tanımla, odalara böl ve STEP / DXF nesnelerini istediğin yere yerleştirerek 3B yerleşim planını hazırla.</div>
+  <button class="start" id="startBtn">Tasarıma Başla →</button>
+  <div class="hint pulse">veya ekranın herhangi bir yerine tıkla</div>
+  <div class="sig">V.Şahin</div>
+</div>
+
+<!-- ================= APP ================= -->
+<div id="app">
+  <header>
+    <div class="brand">
+      <svg width="26" height="26" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 8 L88 30 L88 70 L50 92 L12 70 L12 30 Z" stroke="#3da9fc" stroke-width="5" fill="rgba(61,169,252,.1)"/>
+        <path d="M50 8 L88 30 L50 52 L12 30 Z" fill="#3da9fc" opacity=".6"/>
+      </svg>
+      DO_Plan <small>yerleşim planı</small>
+    </div>
+    <button class="tbtn" id="topPanel" title="Sol paneli gizle/göster" style="margin-left:6px;">◀ Panel</button>
+    <div class="views" title="Görünüm">
+      <button data-view="iso">İzo</button><button data-view="top">Üst</button><button data-view="front">Ön</button><button data-view="back">Arka</button><button data-view="left">Sol</button><button data-view="right">Sağ</button>
+    </div>
+    <div class="spacer"></div>
+    <button class="tbtn" id="topNew">🆕 Yeni Proje</button>
+    <button class="tbtn" id="topSave">💾 Projeyi Kaydet</button>
+    <button class="tbtn" id="topOpen">📂 Proje Aç</button>
+    <button class="tbtn" id="topPDF">🖨 PDF Çıktısı</button>
+    <button class="tbtn" id="topMove">🔒 Taşı: Kapalı</button>
+    <button class="tbtn" id="topRotate">🔄 Çevir: Kapalı</button>
+    <input type="file" id="projInput" style="display:none">
+    <button class="tbtn" id="topReset">↺ Görünüm</button>
+    <button class="tbtn" id="topGrid">▦ Izgara</button>
+    <button class="tbtn" id="topRuler">📏 Cetvel</button>
+    <button class="tbtn" id="topDim">📐 Ölçü</button>
+    <button class="tbtn" id="topHome">⌂ Karşılama</button>
+  </header>
+
+  <aside>
+    <div class="card">
+      <h3 id="areaHeader" style="cursor:pointer;justify-content:space-between;">
+        <span><span class="num">1</span> Tasarım Alanını Belirle</span>
+        <span id="areaToggle" style="color:var(--muted);">▾</span>
+      </h3>
+      <div id="areaBody">
+        <div class="row">
+          <div class="fld"><label>Genişlik (mm)</label><input type="number" id="W" value="12000" min="1"></div>
+          <div class="fld"><label>Uzunluk (mm)</label><input type="number" id="L" value="7000" min="1"></div>
+          <div class="fld"><label>Yükseklik (mm)</label><input type="number" id="H" value="2000" min="0"></div>
+        </div>
+        <div class="row">
+          <div class="fld"><label>Zemin Kalınlığı (mm)</label><input type="number" id="floorThk" value="100" min="0"></div>
+          <div class="fld"><label>Zemin Rengi</label><input type="color" id="floorColor" value="#dfe6ee" style="width:100%;height:40px;padding:4px;background:#0f151d;border:1px solid var(--line);border-radius:8px;"></div>
+          <div class="fld" style="display:flex;align-items:flex-end;"><button class="btn" id="buildArea" style="width:100%;line-height:1.2;">Kaydet /<br>Güncelle</button></div>
+        </div>
+        <div class="hint2">Yükseklik 0 ise zemin alanı, 0'dan büyükse küp oluşur. Sol‑alt köşe <b>(0,0,0)</b> sıfır noktasıdır.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 id="subHeader" style="cursor:pointer;justify-content:space-between;">
+        <span><span class="num">2</span> Alan İçine Alan Ekle</span>
+        <span id="subToggle" style="color:var(--muted);">▸</span>
+      </h3>
+      <div id="subBody" style="display:none;">
+        <button class="btn" id="addSub" style="width:100%;background:linear-gradient(90deg,#5bbf6a,#3f9d52);color:#fff;">+ Yeni Alan Ekle</button>
+        <div class="hint2" style="margin-top:8px;">Yeni alan ekleyip aşağıdaki kartından ölçü, konum, renk ve şekil değerlerini düzenle. Daire için Şekil’i “Daire” yap (yalnız çap girilir).</div>
+        <div class="list" id="subList" style="margin-top:8px;"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 id="matHeader" style="cursor:pointer;justify-content:space-between;">
+        <span><span class="num">3</span> Malzeme Ekle</span>
+        <span style="display:flex;align-items:center;gap:8px;">
+          <button class="btn" id="importBtn" style="width:auto;padding:7px 16px;margin:0;">Dosya Seç</button>
+          <span id="matToggle" style="color:var(--muted);">▾</span>
+        </span>
+      </h3>
+      <div id="matBody">
+        <label style="margin-top:4px;">Eklenecek alan</label>
+        <select id="targetArea"><option value="main">Ana Alan</option></select>
+        <input type="file" id="fileInput" accept=".step,.stp,.stl,.obj,.glb,.gltf,.3mf,.dxf" style="display:none">
+        <div class="hint2">Her seçim <b>yeni bir nesne</b> ekler. Renkli gelmesi için <b>3MF</b> veya <b>GLB/GLTF</b> kullan. Nesne ayarları listede her nesnenin altında açılır.</div>
+        <div class="list" id="objList"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 id="libHeader" style="cursor:pointer;justify-content:space-between;">
+        <span>★ Kütüphane</span>
+        <span style="display:flex;align-items:center;gap:8px;">
+          <button class="btn" id="libLoadBtn" style="width:auto;padding:7px 14px;margin:0;">Kütüphane Seç</button>
+          <span id="libToggle" style="color:var(--muted);">▾</span>
+        </span>
+      </h3>
+      <input type="file" id="libInput" accept=".json" style="display:none">
+      <div id="libBody">
+        <div class="hint2" style="margin-top:0;">Kaydettiğin nesneler burada saklanır (tarayıcıda kalıcı). <b>＋</b> ile tekrar sahaya ekle, adını/rengini değiştir. <b>Kütüphane Seç</b> ile daha önce dosyaya kaydettiğin kütüphaneyi yükle.</div>
+        <button class="btn sec mini" id="libSaveFile" style="width:100%;margin-bottom:8px;">💾 Kütüphaneyi Dosyaya Kaydet</button>
+        <div class="list" id="libList"></div>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <canvas id="view"></canvas>
+    <div id="viewhelp">Döndür: <span class="kbd">sol tık</span> · Kaydır: <span class="kbd">sağ tık</span> · Zoom: <span class="kbd">tekerlek</span> · Nesne seç: <span class="kbd">tıkla</span></div>
+    <div id="hud">Alan: <b id="hudArea">—</b><br>Oda: <b id="hudRooms">0</b> · Nesne: <b id="hudObjs">0</b></div>
+    <div id="loading"><div class="spin"></div><div id="loadingTxt">STEP dosyası okunuyor…</div></div>
+  </main>
+  <div id="dragTip"></div>
+  <div id="dimMenu"></div>
+  <div id="reopenTab" title="Paneli aç"><span class="rt-ar">▶</span><span class="rt-tx">PANEL</span></div>
+</div>
+
+<div id="errBanner"></div>
+
+<!-- ===== EARLY: karşılama geçişi kütüphanelerden BAĞIMSIZ çalışır ===== -->
+<script>
+(function(){
+  var welcome=document.getElementById('welcome');
+  var app=document.getElementById('app');
+  var entered=false;
+  window.DOPlanErr=function(msg){
+    var b=document.getElementById('errBanner');
+    b.style.display='block';
+    b.innerHTML='⚠ '+msg;
+  };
+  window.DOPlanShowApp=function(){
+    if(entered) return; entered=true;
+    welcome.style.opacity='0';
+    setTimeout(function(){
+      welcome.style.display='none';
+      app.style.display='grid';
+      if(typeof window.DOPlanInit==='function'){
+        try{ window.DOPlanInit(); }catch(e){ window.DOPlanErr('Başlatma hatası: '+e.message); }
+      } else {
+        window.__doplanPending=true;
+        window.DOPlanErr('3B motoru yükleniyor… Birkaç saniye içinde açılmazsa internet bağlantını kontrol et ya da BENIOKU.txt\'deki yerel sunucu adımıyla açıp sayfayı yenile.');
+      }
+    },450);
+  };
+  window.DOPlanHome=function(){ entered=false; app.style.display='none'; welcome.style.display='flex'; welcome.style.opacity='1'; };
+  document.getElementById('startBtn').addEventListener('click',function(e){e.stopPropagation();window.DOPlanShowApp();});
+  welcome.addEventListener('click',function(){window.DOPlanShowApp();});
+  window.addEventListener('error',function(ev){ if(ev&&ev.message) window.DOPlanErr('JS hatası: '+ev.message); });
+})();
+</script>
+
+<!-- three.js + OpenCASCADE (STEP) -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/STLLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/OBJLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/libs/fflate.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/3MFLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/occt-import-js@0.0.23/dist/occt-import-js.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<!-- ===== MAIN ===== -->
+<script>
+/* DO_Plan v0.3 — alan + odalar + STEP/DXF import + yerleştirme.
+   Z yukarı (CAD). Alan köşesi=(0,0,0). İç birim=metre (mm/1000). */
+const S=0.001;
+const state={ area:{W:12000,L:7000,H:2000,Z:0,rot:0,floorThk:100,floorColor:'#dfe6ee'}, subs:[], objects:[], library:[], selectedSub:null, selectedObj:null, showGrid:true, showRuler:false, dimMode:'off', dimSel:new Set(), dimSelSub:new Set(), dimHide:new Set(), measures:[], moveMode:false, rotateMode:false };
+let dirty=false, savedView=null;
+const measure={p1:null,p2:null,mx:0,my:0,hx:null,hy:null,hsnap:false};
+// İki nokta + fare konumundan YATAY/DİKEY (linear) ölçü belirle (CAD tarzı)
+function linearDim(p1,p2,mx,my){ const avgX=(p1.x+p2.x)/2, avgY=(p1.y+p2.y)/2;
+  const horiz = Math.abs(my-avgY) >= Math.abs(mx-avgX);
+  return { horiz, lvl: horiz?my:mx }; }
+function resetMeasure(){ measure.p1=null; measure.p2=null; measure.hx=null; measure.hy=null; }
+function confirmMeasure(){ if(measure.p1&&measure.p2){ const d=linearDim(measure.p1,measure.p2,measure.mx,measure.my);
+    state.measures.push({p1:{x:measure.p1.x,y:measure.p1.y},p2:{x:measure.p2.x,y:measure.p2.y},horiz:d.horiz,lvl:d.lvl}); } resetMeasure(); }
+const _pv=new THREE.Vector3();
+function projPx(x,y,z,rect){ _pv.set(x,y,z).project(camera); if(_pv.z>1) return null; return {x:(_pv.x*0.5+0.5)*rect.width, y:(-_pv.y*0.5+0.5)*rect.height}; }
+// EKRAN üzerinde en yakın köşe/kenara yapış (px cinsinden) — perspektifte de kolay
+function snapScreen(clientX,clientY){
+  if(!camera||!renderer) return null;
+  const rect=renderer.domElement.getBoundingClientRect(); const cx=clientX-rect.left, cy=clientY-rect.top;
+  const W=state.area.W*S,L=state.area.L*S,Z=state.area.Z*S; const CORN=22,EDG=14;
+  let best=null,bestPx=Infinity,bestCorner=false;
+  const corner=(x,y,z)=>{ const s=projPx(x,y,z,rect); if(!s)return; const d=Math.hypot(s.x-cx,s.y-cy); if(d<CORN && (!bestCorner||d<bestPx)){best={x,y};bestPx=d;bestCorner=true;} };
+  const edge=(x0,y0,x1,y1,z)=>{ const s0=projPx(x0,y0,z,rect), s1=projPx(x1,y1,z,rect); if(!s0||!s1)return; const vx=s1.x-s0.x,vy=s1.y-s0.y,l2=vx*vx+vy*vy; let t=l2?((cx-s0.x)*vx+(cy-s0.y)*vy)/l2:0; t=Math.max(0,Math.min(1,t)); const sx=s0.x+vx*t,sy=s0.y+vy*t,d=Math.hypot(sx-cx,sy-cy); if(!bestCorner && d<EDG && d<bestPx){best={x:x0+(x1-x0)*t,y:y0+(y1-y0)*t};bestPx=d;} };
+  const addBox=(x0,y0,x1,y1,z)=>{ const zz=z==null?Z:z; corner(x0,y0,zz);corner(x1,y0,zz);corner(x0,y1,zz);corner(x1,y1,zz); edge(x0,y0,x1,y0,zz);edge(x1,y0,x1,y1,zz);edge(x1,y1,x0,y1,zz);edge(x0,y1,x0,y0,zz); };
+  addBox(0,0,W,L);
+  if(worldGroup){ worldGroup.updateMatrixWorld(true); state.objects.forEach(o=>{ if(!o.geom)return; const b=new THREE.Box3().setFromObject(o.geom); if(isFinite(b.min.x)){ addBox(b.min.x,b.min.y,b.max.x,b.max.y,b.min.z); addBox(b.min.x,b.min.y,b.max.x,b.max.y,b.max.z); } }); }
+  state.subs.forEach(s=>{ const b=roomBox(s); if(b){ const zt=(state.area.Z+(s.H||0))*S; addBox(b.min.x,b.min.y,b.max.x,b.max.y,b.min.z); if(zt>b.min.z+1e-4) addBox(b.min.x,b.min.y,b.max.x,b.max.y,zt); } });
+  return best?{x:best.x,y:best.y,snapped:true}:null;
+}
+let subId=1, objId=1, libId=1;
+const LIB_KEY='doplan_library_v1';
+const palette=['#f0a63a','#37d67a','#e06a9e','#9b7cff','#3da9fc','#f26d6d','#4dd0c0','#c0d04d'];
+/* tabana gelecek yüzeye göre [X°, Y°] döndürme */
+const FACE_ROT={ 'z-':[0,0], 'z+':[180,0], 'y-':[90,0], 'y+':[-90,0], 'x-':[0,-90], 'x+':[0,90] };
+
+let renderer,scene,camera,controls,worldGroup,gridHelper,rulerGroup,dimGroup,raycaster,mouse;
+let dimLineMat,dimGapMat,dimPtMat; const _labelCache=new Map(); let dimLabels=[];
+// Ekranda tıklanan noktaya en yakın ölçü etiketini bul (kaldırmak için)
+function dimHitTest(clientX,clientY){ if(!camera||!renderer||!dimLabels.length) return null;
+  const rect=renderer.domElement.getBoundingClientRect(); const cx=clientX-rect.left, cy=clientY-rect.top;
+  let best=null,bd=32; // px eşik
+  dimLabels.forEach(d=>{ const s=projPx(d.x,d.y,d.z,rect); if(!s)return; const dd=Math.hypot(s.x-cx,s.y-cy); if(dd<bd){bd=dd;best=d.key;} });
+  return best; }
+let occtPromise=null;
+function getOcct(){
+  if(typeof occtimportjs==='undefined') throw new Error('STEP okuyucu (occt-import-js) yüklenemedi — internet bağlantısı gerekir.');
+  if(!occtPromise) occtPromise=occtimportjs({locateFile:(f)=>'https://cdn.jsdelivr.net/npm/occt-import-js@0.0.23/dist/'+f});
+  return occtPromise;
+}
+function num(id){const v=parseFloat(document.getElementById(id).value);return isNaN(v)?0:v;}
+
+/* ---------- INIT (kütüphaneler yüklendikten sonra çağrılır) ---------- */
+function init(){
+  if(typeof THREE==='undefined'){ window.DOPlanErr('three.js yüklenemedi — internet bağlantını kontrol et veya yerel sunucu ile aç.'); return; }
+  var _eb=document.getElementById('errBanner'); if(_eb)_eb.style.display='none';
+  const canvas=document.getElementById('view');
+  renderer=new THREE.WebGLRenderer({canvas,antialias:true,preserveDrawingBuffer:true,logarithmicDepthBuffer:true});
+  renderer.setPixelRatio(window.devicePixelRatio);
+  scene=new THREE.Scene(); scene.background=new THREE.Color(0xffffff);
+  camera=new THREE.PerspectiveCamera(50,1,0.01,10000); camera.up.set(0,0,1);
+  if(!THREE.OrbitControls){ window.DOPlanErr('OrbitControls yüklenemedi — internet bağlantını kontrol et.'); return; }
+  controls=new THREE.OrbitControls(camera,canvas); controls.enableDamping=true; controls.dampingFactor=0.08;
+  scene.add(new THREE.AmbientLight(0xffffff,0.8));
+  const d1=new THREE.DirectionalLight(0xffffff,0.7); d1.position.set(1,-1.4,2.2); scene.add(d1);
+  const d2=new THREE.DirectionalLight(0xbcd6ff,0.35); d2.position.set(-1.5,1,1.2); scene.add(d2);
+  worldGroup=new THREE.Group(); scene.add(worldGroup);
+  rulerGroup=new THREE.Group(); scene.add(rulerGroup);
+  dimGroup=new THREE.Group(); scene.add(dimGroup);
+  dimLineMat=new THREE.LineBasicMaterial({color:0xe0873a});
+  dimGapMat=new THREE.LineBasicMaterial({color:0x8a97a8,transparent:true,opacity:0.5});
+  dimPtMat=new THREE.LineBasicMaterial({color:0x2fae62});
+  raycaster=new THREE.Raycaster(); mouse=new THREE.Vector2();
+
+  wireControls();
+  onResize(); rebuild(); frameView(); renderSubList(); renderObjList(); renderLibList(); loadLibraryLS(); updateRuler();
+  (function loop(){ requestAnimationFrame(loop); if(controls)controls.update(); renderer.render(scene,camera); })();
+}
+
+/* ---------- scene helpers ---------- */
+function clearGroup(g){ while(g.children.length){ const c=g.children.pop(); disposeObj(c);} }
+function disposeObj(o){ o.traverse&&o.traverse(n=>{ if(n.geometry)n.geometry.dispose(); if(n.material){(Array.isArray(n.material)?n.material:[n.material]).forEach(m=>m.dispose&&m.dispose());} }); }
+function makeBox(w,l,h,color,opacity){
+  const geo=new THREE.BoxGeometry(w,l,h);
+  const mesh=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color,transparent:true,opacity,roughness:.85,depthWrite:opacity>=0.99}));
+  const edges=new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color}));
+  const g=new THREE.Group();g.add(mesh);g.add(edges);return g;
+}
+function makePlane(w,l,color,opacity){
+  const geo=new THREE.PlaneGeometry(w,l);
+  const mesh=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color,transparent:true,opacity,roughness:.9,side:THREE.DoubleSide,depthWrite:opacity>=0.99}));
+  const edges=new THREE.LineSegments(new THREE.EdgesGeometry(geo),new THREE.LineBasicMaterial({color}));
+  const g=new THREE.Group();g.add(mesh);g.add(edges);return g;
+}
+function ringGeom(r,seg){ const p=[]; for(let i=0;i<=seg;i++){const a=i/seg*Math.PI*2; p.push(Math.cos(a)*r,Math.sin(a)*r,0);} return new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(p,3)); }
+function makeCircle(r,color,opacity){
+  const mesh=new THREE.Mesh(new THREE.CircleGeometry(r,64),new THREE.MeshStandardMaterial({color,transparent:true,opacity,roughness:.9,side:THREE.DoubleSide,depthWrite:opacity>=0.99}));
+  const edges=new THREE.Line(ringGeom(r,64),new THREE.LineBasicMaterial({color}));
+  const g=new THREE.Group();g.add(mesh);g.add(edges);return g;
+}
+function makeCyl(r,h,color,opacity){
+  const geo=new THREE.CylinderGeometry(r,r,h,48); geo.rotateX(Math.PI/2);
+  const mesh=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color,transparent:true,opacity,roughness:.85,depthWrite:opacity>=0.99}));
+  const g=new THREE.Group();g.add(mesh);
+  const top=new THREE.Line(ringGeom(r,48),new THREE.LineBasicMaterial({color})); top.position.z=h/2;
+  const bot=new THREE.Line(ringGeom(r,48),new THREE.LineBasicMaterial({color})); bot.position.z=-h/2;
+  g.add(top);g.add(bot);return g;
+}
+/* 0.5 m soluk kare ızgara — köşesi local (0,0), w×l alanı kaplar (iç birim: metre) */
+function makeGrid(w,l,step,color,opacity){
+  const p=[];
+  const nx=Math.floor(w/step+1e-6);
+  for(let i=0;i<=nx;i++){const x=i*step; p.push(x,0,0, x,l,0);}
+  if(nx*step < w-1e-6){ p.push(w,0,0, w,l,0); }
+  const ny=Math.floor(l/step+1e-6);
+  for(let j=0;j<=ny;j++){const y=j*step; p.push(0,y,0, w,y,0);}
+  if(ny*step < l-1e-6){ p.push(0,l,0, w,l,0); }
+  const geo=new THREE.BufferGeometry(); geo.setAttribute('position',new THREE.Float32BufferAttribute(p,3));
+  return new THREE.LineSegments(geo,new THREE.LineBasicMaterial({color,transparent:true,opacity}));
+}
+/* ---- Metraj cetveli (alan dışı, 4 kenar, 0.5 m) ---- */
+function makeLabel(text){
+  const c=document.createElement('canvas'); c.width=128; c.height=64;
+  const ctx=c.getContext('2d');
+  if(ctx){ ctx.clearRect(0,0,128,64); ctx.fillStyle='#1d2b3d'; ctx.font='bold 30px sans-serif'; ctx.textAlign='center'; ctx.textBaseline='middle'; ctx.fillText(text,64,34); }
+  const tex=new THREE.CanvasTexture(c); tex.needsUpdate=true;
+  const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:tex,transparent:true,depthTest:false,depthWrite:false}));
+  sp.scale.set(0.7,0.35,1); return sp;
+}
+function fmtM(m){ return (Math.round(m*10)%10===0)? m.toFixed(0) : m.toFixed(1); }
+function updateRuler(){
+  if(!rulerGroup) return;
+  while(rulerGroup.children.length){ const c=rulerGroup.children.pop(); if(c.geometry)c.geometry.dispose(); if(c.material){ if(c.material.map)c.material.map.dispose(); c.material.dispose&&c.material.dispose(); } }
+  const rb=document.getElementById('topRuler'); if(rb){ const on=state.showRuler; rb.style.background=on?'var(--accent)':''; rb.style.color=on?'#04121f':''; rb.style.borderColor=on?'var(--accent)':''; rb.style.fontWeight=on?'700':''; }
+  if(!state.showRuler) return;
+  const W=state.area.W*S, L=state.area.L*S, Z=state.area.Z*S, gap=0.1, tick=0.1, step=0.5, col=0x33465e;
+  const pts=[];
+  function lbl(x,y,t){ const s=makeLabel(t); s.position.set(x,y,Z+0.02); rulerGroup.add(s); }
+  const nx=Math.round(state.area.W/500);
+  for(let i=0;i<=nx;i++){ const x=Math.min(i*step*1000, state.area.W)*S; const t=fmtM(i*step);
+    pts.push(x,-gap,Z, x,-gap-tick,Z);  pts.push(x,L+gap,Z, x,L+gap+tick,Z);
+    lbl(x,-gap-tick-0.14,t); lbl(x,L+gap+tick+0.14,t); }
+  const ny=Math.round(state.area.L/500);
+  for(let j=0;j<=ny;j++){ const y=Math.min(j*step*1000, state.area.L)*S; const t=fmtM(j*step);
+    pts.push(-gap,y,Z, -gap-tick,y,Z);  pts.push(W+gap,y,Z, W+gap+tick,y,Z);
+    lbl(-gap-tick-0.2,y,t); lbl(W+gap+tick+0.2,y,t); }
+  // raylar (4 kenar çizgisi)
+  pts.push(0,-gap,Z, W,-gap,Z);  pts.push(0,L+gap,Z, W,L+gap,Z);
+  pts.push(-gap,0,Z, -gap,L,Z);  pts.push(W+gap,0,Z, W+gap,L,Z);
+  const geo=new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(pts,3));
+  rulerGroup.add(new THREE.LineSegments(geo,new THREE.LineBasicMaterial({color:col})));
+  // köşe etiketleri: metre birimi ipucu
+  const cor=makeLabel('m'); cor.position.set(-gap-tick-0.3,-gap-tick-0.22,Z+0.02); cor.material.opacity=0.6; rulerGroup.add(cor);
+}
+
+/* ---- Ölçülendirme (nesne X/Y + nesneler arası mesafe) ---- */
+function labelSprite(text,colorHex){
+  const key=colorHex+'|'+text; let mat=_labelCache.get(key);
+  if(!mat){ const c=document.createElement('canvas'); c.width=256; c.height=64; const x=c.getContext('2d');
+    if(x){ x.clearRect(0,0,256,64); x.fillStyle=colorHex; x.font='bold 40px sans-serif'; x.textAlign='center'; x.textBaseline='middle'; x.fillText(text,128,34); }
+    const tex=new THREE.CanvasTexture(c); tex.needsUpdate=true;
+    mat=new THREE.SpriteMaterial({map:tex,transparent:true,depthTest:false,depthWrite:false}); _labelCache.set(key,mat); }
+  const sp=new THREE.Sprite(mat); sp.scale.set(1.5,0.375,1); return sp;
+}
+function measureLabel(main,sub){
+  const key='M|'+main+'|'+sub; let mat=_labelCache.get(key);
+  if(!mat){ const c=document.createElement('canvas'); c.width=360; c.height=120; const x=c.getContext('2d');
+    if(x){ x.clearRect(0,0,360,120); x.textAlign='center'; x.fillStyle='#1f8f4d'; x.font='bold 50px sans-serif'; x.fillText(main,180,44); x.fillStyle='#3a7d55'; x.font='30px sans-serif'; x.fillText(sub,180,90); }
+    const tex=new THREE.CanvasTexture(c); tex.needsUpdate=true;
+    mat=new THREE.SpriteMaterial({map:tex,transparent:true,depthTest:false,depthWrite:false}); _labelCache.set(key,mat); }
+  const sp=new THREE.Sprite(mat); sp.scale.set(2.0,0.667,1); return sp;
+}
+function roomBox(s){ if(!s)return null; let x0,y0,x1,y1;
+  if(s.shape==='circle'){ const r=(s.D||0)/2; x0=s.X-r;y0=s.Y-r;x1=s.X+r;y1=s.Y+r; }
+  else { x0=s.X;y0=s.Y;x1=s.X+(s.W||0);y1=s.Y+(s.L||0); }
+  const b=new THREE.Box3(); b.min.set(x0*S,y0*S,state.area.Z*S); b.max.set(x1*S,y1*S,state.area.Z*S+0.01); return b; }
+function updateDims(){
+  if(!dimGroup) return;
+  while(dimGroup.children.length){ const c=dimGroup.children.pop(); if(c.geometry)c.geometry.dispose(); }
+  dimLabels=[];
+  const db=document.getElementById('topDim');
+  if(db){ const on=state.dimMode!=='off';
+    let selN=state.dimSel.size + state.dimSelSub.size;
+    if(state.dimMode==='all'){ db.style.background='#3da9fc'; db.style.color='#04121f'; db.style.borderColor='#3da9fc'; db.style.fontWeight='700'; db.textContent='📐 Ölçü: TÜMÜ'; }
+    else if(state.dimMode==='sel'){ db.style.background='#e0873a'; db.style.color='#04121f'; db.style.borderColor='#e0873a'; db.style.fontWeight='700'; db.textContent='📐 Ölçü: SEÇİLİ ('+selN+')'; }
+    else if(state.dimMode==='point'){ db.style.background='#37d67a'; db.style.color='#04121f'; db.style.borderColor='#37d67a'; db.style.fontWeight='700'; db.textContent='📐 Ölçü: NOKTA'; }
+    else { db.style.background=''; db.style.color=''; db.style.borderColor=''; db.style.fontWeight=''; db.textContent='📐 Ölçü: Kapalı'; } }
+  if(state.dimMode==='off' || !worldGroup) return;
+  const Zp=state.area.Z*S+0.03;
+  if(state.dimMode==='point'){
+    const seg=(pts,mat)=>{ const g=new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(pts,3)); dimGroup.add(new THREE.LineSegments(g,mat||dimPtMat)); };
+    const mkr=(x,y)=>{ const d=0.09; seg([x-d,y,Zp,x+d,y,Zp, x,y-d,Zp,x,y+d,Zp]); };
+    const tk=0.13;
+    // CAD tarzı YATAY / DİKEY ölçü: uzatma çizgileri + tik + tek temiz değer
+    const linear=(p1,p2,horiz,lvl)=>{
+      if(horiz){ const y=lvl, sgn=(y>=(p1.y+p2.y)/2)?1:-1;
+        seg([p1.x,p1.y,Zp,p1.x,y,Zp, p2.x,p2.y,Zp,p2.x,y,Zp],dimGapMat);      // uzatma çizgileri
+        seg([p1.x,y,Zp,p2.x,y,Zp, p1.x,y-tk,Zp,p1.x,y+tk,Zp, p2.x,y-tk,Zp,p2.x,y+tk,Zp]); // ölçü çizgisi + tikler
+        const val=Math.round(Math.abs(p2.x-p1.x)/S); const sp=labelSprite(val+' mm','#1f8f4d'); sp.position.set((p1.x+p2.x)/2, y+sgn*0.34, Zp+0.03); dimGroup.add(sp);
+      } else { const x=lvl, sgn=(x>=(p1.x+p2.x)/2)?1:-1;
+        seg([p1.x,p1.y,Zp,x,p1.y,Zp, p2.x,p2.y,Zp,x,p2.y,Zp],dimGapMat);
+        seg([x,p1.y,Zp,x,p2.y,Zp, x-tk,p1.y,Zp,x+tk,p1.y,Zp, x-tk,p2.y,Zp,x+tk,p2.y,Zp]);
+        const val=Math.round(Math.abs(p2.y-p1.y)/S); const sp=labelSprite(val+' mm','#1f8f4d'); sp.position.set(x+sgn*0.6, (p1.y+p2.y)/2, Zp+0.03); dimGroup.add(sp);
+      } };
+    state.measures.forEach(mz=>{ linear(mz.p1,mz.p2,mz.horiz,mz.lvl); mkr(mz.p1.x,mz.p1.y); mkr(mz.p2.x,mz.p2.y); });
+    if(measure.p1 && !measure.p2){ seg([measure.p1.x,measure.p1.y,Zp,measure.mx,measure.my,Zp],dimGapMat); mkr(measure.p1.x,measure.p1.y); }
+    else if(measure.p1 && measure.p2){ const d=linearDim(measure.p1,measure.p2,measure.mx,measure.my); linear(measure.p1,measure.p2,d.horiz,d.lvl); mkr(measure.p1.x,measure.p1.y); mkr(measure.p2.x,measure.p2.y); }
+    if(measure.hx!=null){ const mat=measure.hsnap?dimPtMat:dimGapMat; const r=0.16, pp=[]; for(let i=0;i<=28;i++){const a=i/28*Math.PI*2; pp.push(measure.hx+Math.cos(a)*r,measure.hy+Math.sin(a)*r,Zp+0.02);} const g=new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(pp,3)); dimGroup.add(new THREE.Line(g,mat)); seg([measure.hx-r,measure.hy,Zp+0.02,measure.hx+r,measure.hy,Zp+0.02, measure.hx,measure.hy-r,Zp+0.02,measure.hx,measure.hy+r,Zp+0.02],mat); }
+    return;
+  }
+  worldGroup.updateMatrixWorld(true);
+  const W=state.area.W*S, L=state.area.L*S, Z=state.area.Z*S+0.03, tk=0.1, eps=0.006, gap=1.1;
+  let objs=state.objects.filter(o=>o.geom);
+  let rms=state.subs.slice();
+  if(state.dimMode==='sel'){ objs=objs.filter(o=>state.dimSel.has(o.id)); rms=rms.filter(s=>state.dimSelSub.has(s.id)); }
+  const boxes=[];
+  objs.forEach(o=>{ const b=new THREE.Box3().setFromObject(o.geom); if(isFinite(b.min.x)) boxes.push(b); });
+  rms.forEach(s=>{ const b=roomBox(s); if(b&&isFinite(b.min.x)) boxes.push(b); });
+  if(!boxes.length) return;
+  const line=(pts)=>{ const g=new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(pts,3)); dimGroup.add(new THREE.LineSegments(g,dimLineMat)); };
+  const lab=(x,y,t,key)=>{ const s=labelSprite(t,'#d97a2b'); s.position.set(x,y,Z+0.02); dimGroup.add(s); if(key)dimLabels.push({key,x,y,z:Z+0.02}); };
+  const topB=[],botB=[],leftB=[],rightB=[];
+  boxes.forEach(b=>{ const cx=(b.min.x+b.max.x)/2, cy=(b.min.y+b.max.y)/2; (cy>=L/2?topB:botB).push(b); (cx<W/2?leftB:rightB).push(b); });
+  // sınırlar + uzatma çizgisinin nesne kenarından başlaması
+  function buildBounds(sub,ea,eb,perp,max,areaEdge,near){
+    const map=[]; const add=(v,from)=>{ for(const m of map){ if(Math.abs(m.v-v)<eps){ m.from=near(m.from,from); return; } } map.push({v,from}); };
+    sub.forEach(b=>{ const p=perp(b); add(ea(b),p); add(eb(b),p); });
+    add(0,areaEdge); add(max,areaEdge);
+    return map.filter(m=>m.v>=-eps&&m.v<=max+eps).sort((p,q)=>p.v-q.v);
+  }
+  function chainX(sub,side){ if(!sub.length)return; const sgn=side==='top'?1:-1, edgeY=side==='top'?L:0, yD=edgeY+sgn*gap;
+    const arr=buildBounds(sub, b=>b.min.x, b=>b.max.x, b=>(side==='top'?b.max.y:b.min.y), W, edgeY, (a,b)=>side==='top'?Math.max(a,b):Math.min(a,b));
+    const segVis=[]; for(let i=0;i<arr.length-1;i++){ const a=arr[i].v,c=arr[i+1].v,len=Math.round((c-a)/S); segVis[i]=(len>=20)&&!state.dimHide.has('x:'+side+':'+Math.round(a/S)+':'+Math.round(c/S)); }
+    const pts=[];
+    arr.forEach((e,j)=>{ if((j>0&&segVis[j-1])||(j<arr.length-1&&segVis[j])) pts.push(e.v,e.from,Z, e.v,yD+sgn*tk,Z); }); // uzatma çizgisi sadece komşu ölçü görünürse
+    for(let i=0;i<arr.length-1;i++){ if(!segVis[i])continue; const a=arr[i].v,c=arr[i+1].v,len=Math.round((c-a)/S); const key='x:'+side+':'+Math.round(a/S)+':'+Math.round(c/S); pts.push(a,yD,Z,c,yD,Z, a,yD-tk,Z,a,yD+tk,Z, c,yD-tk,Z,c,yD+tk,Z); lab((a+c)/2,yD+sgn*0.32,''+len,key); }
+    line(pts); }
+  function chainY(sub,side){ if(!sub.length)return; const sgn=side==='left'?-1:1, edgeX=side==='left'?0:W, xD=edgeX+sgn*gap;
+    const arr=buildBounds(sub, b=>b.min.y, b=>b.max.y, b=>(side==='left'?b.min.x:b.max.x), L, edgeX, (a,b)=>side==='left'?Math.min(a,b):Math.max(a,b));
+    const segVis=[]; for(let i=0;i<arr.length-1;i++){ const a=arr[i].v,c=arr[i+1].v,len=Math.round((c-a)/S); segVis[i]=(len>=20)&&!state.dimHide.has('y:'+side+':'+Math.round(a/S)+':'+Math.round(c/S)); }
+    const pts=[];
+    arr.forEach((e,j)=>{ if((j>0&&segVis[j-1])||(j<arr.length-1&&segVis[j])) pts.push(e.from,e.v,Z, xD+sgn*tk,e.v,Z); });
+    for(let i=0;i<arr.length-1;i++){ if(!segVis[i])continue; const a=arr[i].v,c=arr[i+1].v,len=Math.round((c-a)/S); const key='y:'+side+':'+Math.round(a/S)+':'+Math.round(c/S); pts.push(xD,a,Z,xD,c,Z, xD-tk,a,Z,xD+tk,a,Z, xD-tk,c,Z,xD+tk,c,Z); lab(xD+sgn*0.55,(a+c)/2,''+len,key); }
+    line(pts); }
+  chainX(topB,'top'); chainX(botB,'bottom'); chainY(leftB,'left'); chainY(rightB,'right');
+  // ---- NESNE-NESNE BOŞLUKLARI (koridor açıklıkları, iç kısımda yeşil) ----
+  const gseg=(pts)=>{ const g=new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(pts,3)); dimGroup.add(new THREE.LineSegments(g,dimPtMat)); };
+  const glab=(x,y,t,key)=>{ const s=labelSprite(t,'#2f8f6b'); s.position.set(x,y,Z+0.02); dimGroup.add(s); if(key)dimLabels.push({key,x,y,z:Z+0.02}); };
+  const between=(lo,hi,axis,a0,a1)=>boxes.some(C=>{ if(axis==='x') return C.min.x>lo+eps && C.max.x<hi-eps && Math.min(C.max.y,a1)-Math.max(C.min.y,a0)>0.05;
+    return C.min.y>lo+eps && C.max.y<hi-eps && Math.min(C.max.x,a1)-Math.max(C.min.x,a0)>0.05; });
+  for(let i=0;i<boxes.length;i++)for(let j=i+1;j<boxes.length;j++){ const A=boxes[i],B=boxes[j];
+    { const oy0=Math.max(A.min.y,B.min.y),oy1=Math.min(A.max.y,B.max.y); // yatay açıklık (y aralıkları örtüşürse)
+      if(oy1-oy0>0.05){ let Lb=null,Rb=null; if(A.max.x<=B.min.x+eps){Lb=A;Rb=B;} else if(B.max.x<=A.min.x+eps){Lb=B;Rb=A;}
+        if(Lb){ const xa=Lb.max.x,xb=Rb.min.x,gv=Math.round((xb-xa)/S); if(gv>20 && !between(xa,xb,'x',oy0,oy1)){ const yy=(oy0+oy1)/2, key='gx:'+Math.round(xa/S)+':'+Math.round(xb/S)+':'+Math.round(yy/S); if(!state.dimHide.has(key)){ gseg([xa,yy,Z,xb,yy,Z, xa,yy-tk,Z,xa,yy+tk,Z, xb,yy-tk,Z,xb,yy+tk,Z]); glab((xa+xb)/2,yy+0.28,''+gv,key); } } } } }
+    { const ox0=Math.max(A.min.x,B.min.x),ox1=Math.min(A.max.x,B.max.x); // dikey açıklık (x aralıkları örtüşürse)
+      if(ox1-ox0>0.05){ let Bt=null,Tp=null; if(A.max.y<=B.min.y+eps){Bt=A;Tp=B;} else if(B.max.y<=A.min.y+eps){Bt=B;Tp=A;}
+        if(Bt){ const ya=Bt.max.y,yb=Tp.min.y,gv=Math.round((yb-ya)/S); if(gv>20 && !between(ya,yb,'y',ox0,ox1)){ const xx=(ox0+ox1)/2, key='gy:'+Math.round(ya/S)+':'+Math.round(yb/S)+':'+Math.round(xx/S); if(!state.dimHide.has(key)){ gseg([xx,ya,Z,xx,yb,Z, xx-tk,ya,Z,xx+tk,ya,Z, xx-tk,yb,Z,xx+tk,yb,Z]); glab(xx+0.5,(ya+yb)/2,''+gv,key); } } } } }
+  }
+  // toplam ölçüler (üst ve sol dış hat)
+  if(!state.dimHide.has('total:x')){ const yO=L+2.1, p=[]; p.push(0,yO,Z,W,yO,Z, 0,yO-tk,Z,0,yO+tk,Z, W,yO-tk,Z,W,yO+tk,Z, 0,L,Z,0,yO,Z, W,L,Z,W,yO,Z); line(p); lab(W/2,yO+0.3,''+Math.round(W/S),'total:x'); }
+  if(!state.dimHide.has('total:y')){ const xO=-2.1, p=[]; p.push(xO,0,Z,xO,L,Z, xO-tk,0,Z,xO+tk,0,Z, xO-tk,L,Z,xO+tk,L,Z, 0,0,Z,xO,0,Z, 0,L,Z,xO,L,Z); line(p); lab(xO-0.6,L/2,''+Math.round(L/S),'total:y'); }
+}
+
+function rebuild(){
+  if(!worldGroup) return;
+  clearGroup(worldGroup);
+  const a=state.area, W=a.W*S,L=a.L*S,H=a.H*S,Z=a.Z*S;
+  const areaGrp=new THREE.Group(); areaGrp.rotation.z=a.rot*Math.PI/180; worldGroup.add(areaGrp);
+
+  if(H>0){ const box=makeBox(W,L,H,0x3da9fc,0.10); box.position.set(W/2,L/2,Z+H/2); areaGrp.add(box); }
+  else   { const pl=makePlane(W,L,0x3da9fc,0.15); pl.position.set(W/2,L/2,Z+0.001); areaGrp.add(pl); }
+  const thk=Math.max(0,(a.floorThk||0))*S;
+  if(thk>0){ const fl=makeBox(W,L,thk,(a.floorColor||'#dfe6ee'),0.98); fl.position.set(W/2,L/2,Z-thk/2); areaGrp.add(fl); }
+  else { const fl=makePlane(W,L,(a.floorColor||'#dfe6ee'),0.95); fl.position.set(W/2,L/2,Z); areaGrp.add(fl); }
+  if(state.showGrid){ const mainGrid=makeGrid(W,L,0.5,0x9aa6b6,0.6); mainGrid.position.set(0,0,Z+0.008); areaGrp.add(mainGrid); }
+  const om=new THREE.Mesh(new THREE.SphereGeometry(Math.max(W,L)*0.012,16,16),new THREE.MeshBasicMaterial({color:0x37d67a})); om.position.set(0,0,Z); areaGrp.add(om);
+
+  const roomGroups={};
+  state.subs.forEach(s=>{
+    const sh=(s.H||0)*S, sx=s.X*S, sy=s.Y*S;
+    const rg=new THREE.Group(); rg.position.set(sx,sy,Z+(s.Z||0)*S); rg.rotation.z=(s.rot||0)*Math.PI/180;
+    rg.userData.subId=s.id; s._rg=rg;
+    const onS=(state.selectedSub===s.id);
+    const col=new THREE.Color(s.color); const op=(s.opacity!=null?s.opacity:0.35); let shape;
+    if(s.shape==='circle'){
+      const r=(s.D*S)/2;
+      if(sh>0){ shape=makeCyl(r,sh,col,op); shape.position.set(0,0,sh/2+0.02); }
+      else    { shape=makeCircle(r,col,op); shape.position.set(0,0,0.02); }
+    } else {
+      const sw=s.W*S, sl=s.L*S;
+      if(sh>0){shape=makeBox(sw,sl,sh,col,op);shape.position.set(sw/2,sl/2,sh/2+0.02);}
+      else    {shape=makePlane(sw,sl,col,op);shape.position.set(sw/2,sl/2,0.02);}
+      if(state.showGrid){ const rgrid=makeGrid(sw,sl,0.5,col,0.4); rgrid.position.set(0,0,0.026); rg.add(rgrid); }
+    }
+    if(onS) shape.children.forEach(ch=>{if(ch.material&&ch.material.emissive){ch.material.emissive=col;ch.material.emissiveIntensity=.6;}});
+    rg.add(shape);
+    if(onS){
+      let bmin,bmax;
+      if(s.shape==='circle'){ const r=(s.D*S)/2; bmin=new THREE.Vector3(-r,-r,0); bmax=new THREE.Vector3(r,r,Math.max(sh,0.03)); }
+      else { const sw=s.W*S, sl=s.L*S; bmin=new THREE.Vector3(0,0,0); bmax=new THREE.Vector3(sw,sl,Math.max(sh,0.03)); }
+      const bh=new THREE.Box3Helper(new THREE.Box3(bmin,bmax),new THREE.Color(0xffd400)); rg.add(bh);
+    }
+    areaGrp.add(rg); roomGroups[s.id]=rg;
+  });
+
+  state.objects.forEach(o=>{
+    if(!o.geom) return;
+    const holder=new THREE.Group();
+    let baseZ;
+    if(o.target!=='main' && roomGroups[o.target]){ roomGroups[o.target].add(holder); baseZ=0; }
+    else { areaGrp.add(holder); baseZ=Z; }
+    const rad=Math.PI/180;
+    const fr=FACE_ROT[o.faceDown||'z-']||[0,0];
+    const qFace=new THREE.Quaternion().setFromEuler(new THREE.Euler(fr[0]*rad,fr[1]*rad,0,'XYZ'));
+    const qSpin=new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0,0,1),(o.rot||0)*rad);
+    holder.quaternion.copy(qSpin.multiply(qFace));
+    holder.scale.set((o.mirX?-1:1)*o.scale,(o.mirY?-1:1)*o.scale,(o.mirZ?-1:1)*o.scale);
+    holder.position.set(0,0,0); holder.updateMatrix();
+    if(!o.baseBox){ const p=o.geom.parent; if(p)p.remove(o.geom); o.geom.updateMatrixWorld(true); o.baseBox=new THREE.Box3().setFromObject(o.geom); }
+    const gbox=o.baseBox.clone().applyMatrix4(holder.matrix);
+    let ax=gbox.min.x, ay=gbox.min.y;
+    if(o.anchor==='br'){ ax=gbox.max.x; ay=gbox.min.y; }
+    else if(o.anchor==='tl'){ ax=gbox.min.x; ay=gbox.max.y; }
+    else if(o.anchor==='tr'){ ax=gbox.max.x; ay=gbox.max.y; }
+    else if(o.anchor==='c'){ ax=(gbox.min.x+gbox.max.x)/2; ay=(gbox.min.y+gbox.max.y)/2; }
+    holder.position.set(o.X*S - ax, o.Y*S - ay, baseZ + o.Z*S - gbox.min.z);
+    o.geom.userData.objId=o.id; holder.add(o.geom); o._holder=holder;
+    const on=(state.selectedObj===o.id);
+    o.geom.traverse(n=>{ if(n.material&&n.material.emissive){ n.material.emissive=new THREE.Color(on?0x2b7fd4:0x000000); n.material.emissiveIntensity=on?0.55:0; } });
+    if(on){ const pb=gbox.clone(); pb.translate(holder.position); const bh=new THREE.Box3Helper(pb,new THREE.Color(0xffd400)); if(holder.parent)holder.parent.add(bh); }
+  });
+
+  const axes=new THREE.AxesHelper(Math.max(W,L)*0.28); axes.position.set(0,0,Z); worldGroup.add(axes);
+
+  updateHud(); refreshTargetSelectors(); updateDims();
+}
+
+function frameView(){
+  if(!controls) return;
+  const a=state.area, W=a.W*S,L=a.L*S,H=Math.max(a.H*S,Math.max(a.W,a.L)*S*0.3),Z=a.Z*S;
+  const cx=W/2,cy=L/2,cz=Z+H/2; controls.target.set(cx,cy,cz);
+  const r=Math.max(W,L,H); camera.position.set(cx+r*1.1,cy-r*1.3,cz+r*0.95); controls.update();
+}
+function setView(kind){
+  if(!camera||!controls) return;
+  const a=state.area, W=a.W*S,L=a.L*S, H=(a.H*S)||Math.max(W,L)*0.4, Z=a.Z*S, cx=W/2,cy=L/2,cz=Z+((a.H*S)||0)/2, r=Math.max(W,L,H)*1.4;
+  camera.up.set(0,0,1);
+  if(kind==='top'){ camera.up.set(0,1,0); controls.target.set(cx,cy,Z); camera.position.set(cx,cy,Z+Math.max(W,L)*1.4); }
+  else if(kind==='front'){ controls.target.set(cx,cy,cz); camera.position.set(cx,cy-r,cz); }
+  else if(kind==='back'){ controls.target.set(cx,cy,cz); camera.position.set(cx,cy+r,cz); }
+  else if(kind==='left'){ controls.target.set(cx,cy,cz); camera.position.set(cx-r,cy,cz); }
+  else if(kind==='right'){ controls.target.set(cx,cy,cz); camera.position.set(cx+r,cy,cz); }
+  else { controls.target.set(cx,cy,cz); camera.position.set(cx+W*0.9,cy-L*1.2,cz+Math.max(W,L)*0.85); }
+  controls.update();
+}
+function restoreView(){ if(savedView&&camera&&controls){ camera.up.copy(savedView.up); camera.position.copy(savedView.pos); controls.target.copy(savedView.tgt); controls.update(); savedView=null; } }
+function updateHud(){
+  const a=state.area;
+  document.getElementById('hudArea').textContent=(a.H>0?`${a.W}×${a.L}×${a.H} mm`:`${a.W}×${a.L} mm`)+(a.Z>0?` · +${a.Z}`:'');
+  document.getElementById('hudRooms').textContent=state.subs.length;
+  document.getElementById('hudObjs').textContent=state.objects.length;
+}
+function refreshTargetSelectors(){
+  const opts='<option value="main">Ana Alan</option>'+state.subs.map(s=>`<option value="${s.id}">${s.name}</option>`).join('');
+  const t=document.getElementById('targetArea'); const cur=t.value; t.innerHTML=opts; t.value=cur||'main';
+  const ot=document.getElementById('oTarget');
+  if(ot){ const o=state.objects.find(x=>x.id===state.selectedObj); ot.innerHTML=opts; if(o)ot.value=o.target; }
+}
+function applySubForm(){
+  const s=state.subs.find(x=>x.id===state.selectedSub); if(!s)return;
+  s.shape=document.getElementById('sShape').value;
+  if(s.shape==='circle'){ s.D=Math.max(1,num('sW')); s.W=s.D; s.L=s.D; }
+  else { s.W=Math.max(1,num('sW')); s.L=Math.max(1,num('sL')); s.D=s.W; }
+  s.H=Math.max(0,num('sH')); s.Z=num('sZ'); s.X=num('sX'); s.Y=num('sY'); s.rot=num('sR');
+  s.color=document.getElementById('sColor').value; s.opacity=Math.min(1,Math.max(0,num('sOpac')/100));
+  rebuild();
+}
+function subBodyHTML(s){
+  const circle=(s.shape||'rect')==='circle';
+  return `
+    <div class="row">
+      <div class="fld"><label>${circle?'Çap (mm)':'Genişlik (mm)'}</label><input type="number" id="sW" value="${circle?s.D:s.W}"></div>
+      <div class="fld" style="${circle?'visibility:hidden;':''}"><label>Uzunluk (mm)</label><input type="number" id="sL" value="${s.L}"></div>
+      <div class="fld"><label>Yükseklik (mm)</label><input type="number" id="sH" value="${s.H}"></div>
+    </div>
+    <div class="row">
+      <div class="fld"><label>Şekil</label><select id="sShape"><option value="rect"${!circle?' selected':''}>Dikdörtgen</option><option value="circle"${circle?' selected':''}>Daire</option></select></div>
+      <div class="fld"><label>Açı (°)</label><input type="number" id="sR" value="${s.rot||0}"></div>
+      <div class="fld"><label>Renk</label><input type="color" id="sColor" value="${s.color}" style="width:100%;height:38px;padding:4px;background:#0f151d;border:1px solid var(--line);border-radius:8px;"></div>
+      <div class="fld"><label>Saydamlık (%)</label><input type="number" id="sOpac" value="${Math.round((s.opacity!=null?s.opacity:0.35)*100)}"></div>
+    </div>
+    <div class="row">
+      <div class="fld"><label>X Konum (mm)</label><input type="number" id="sX" value="${s.X}"></div>
+      <div class="fld"><label>Y Konum (mm)</label><input type="number" id="sY" value="${s.Y}"></div>
+      <div class="fld"><label>Z Konum (mm)</label><input type="number" id="sZ" value="${s.Z||0}"></div>
+    </div>
+    <div class="hint2" style="margin-top:0;">Dikdörtgen: X/Y sol‑alt köşe. Daire: X/Y merkez (yalnız çap).</div>`;
+}
+function wireSubBody(s,body){
+  body.querySelectorAll('#sW,#sL,#sH,#sR,#sOpac,#sX,#sY,#sZ').forEach(el=>el.addEventListener('input',applySubForm));
+  body.querySelector('#sColor').addEventListener('input',applySubForm);
+  body.querySelector('#sShape').addEventListener('change',()=>{ applySubForm(); renderSubList(); });
+}
+function renderSubList(){
+  const box=document.getElementById('subList'); box.innerHTML='';
+  if(!state.subs.length){ box.innerHTML='<div class="hint2" style="opacity:.7;">Henüz alan yok. “+ Yeni Alan Ekle” ile ekle.</div>'; return; }
+  state.subs.forEach(s=>{
+    const open=state.selectedSub===s.id;
+    const dim=(s.shape==='circle')?('⌀'+s.D):(s.W+'×'+s.L);
+    const item=document.createElement('div'); item.className='acc'+(open?' open':'');
+    const head=document.createElement('div'); head.className='accHead';
+    head.innerHTML=`<span class="accName"><span class="accDot" style="background:${s.color}"></span>${s.name} <span style="color:#cbd8e6;font-size:11px;">${dim}${s.H?('×'+s.H):''} @(${s.X},${s.Y})</span></span><button class="accDel" title="sil">×</button><span class="accArrow">${open?'▾':'▸'}</span>`;
+    head.addEventListener('click',(e)=>{ if(e.target.classList.contains('accDel'))return; state.selectedSub=open?null:s.id; renderSubList(); rebuild(); });
+    head.querySelector('.accDel').addEventListener('click',(e)=>{e.stopPropagation();pushUndo();state.subs=state.subs.filter(x=>x.id!==s.id);if(state.selectedSub===s.id)state.selectedSub=null;renderSubList();rebuild();});
+    item.appendChild(head);
+    if(open){ const body=document.createElement('div'); body.className='accBody'; body.innerHTML=subBodyHTML(s); item.appendChild(body); wireSubBody(s,body); }
+    box.appendChild(item);
+  });
+}
+function objBodyHTML(o){
+  const tgtOpts='<option value="main"'+(o.target==='main'?' selected':'')+'>Ana Alan</option>'+state.subs.map(s=>`<option value="${s.id}"${o.target==s.id?' selected':''}>${s.name}</option>`).join('');
+  const faceOpts=[['z-','Alt Yüzey'],['z+','Üst Yüzey'],['y-','Ön Yüzey'],['y+','Arka Yüzey'],['x-','Sol Yüzey'],['x+','Sağ Yüzey']].map(f=>`<option value="${f[0]}"${(o.faceDown||'z-')===f[0]?' selected':''}>${f[1]}</option>`).join('');
+  const anchOpts=[['bl','Sol Alt Köşe'],['br','Sağ Alt Köşe'],['tl','Sol Üst Köşe'],['tr','Sağ Üst Köşe'],['c','Merkez']].map(a=>`<option value="${a[0]}"${(o.anchor||'bl')===a[0]?' selected':''}>${a[1]}</option>`).join('');
+  return `
+    <div class="orow"><label>Malzemenin Ekleneceği Alan</label><select id="oTarget">${tgtOpts}</select></div>
+    <div class="orow"><label>Tabana Gelecek Yüzey</label><select id="oFace">${faceOpts}</select></div>
+    <div class="orow"><label>Sıfır Referans Noktası</label><select id="oAnchor">${anchOpts}</select></div>
+    <div class="row">
+      <div class="fld"><label>Konum X (mm)</label><input type="number" id="oX" value="${o.X}"></div>
+      <div class="fld"><label>Konum Y (mm)</label><input type="number" id="oY" value="${o.Y}"></div>
+      <div class="fld"><label>Konum Z (mm)</label><input type="number" id="oZ" value="${o.Z}"></div>
+    </div>
+    <div class="row">
+      <div class="fld"><label>Duruş Açısı (°)</label><input type="number" id="oRZ" value="${o.rot||0}"></div>
+      <div class="fld"><label>Ölçek</label><input type="number" id="oS" step="0.1" value="${o.scale}"></div>
+      <div class="fld"><label>Renk</label><input type="color" id="oColor" value="${o.color}" style="width:100%;height:38px;padding:4px;background:#0f151d;border:1px solid var(--line);border-radius:8px;"></div>
+    </div>
+    <div class="orow"><label>Aynalama</label><div class="toggle octl"><button id="mirX"${o.mirX?' class="on"':''}>X</button><button id="mirY"${o.mirY?' class="on"':''}>Y</button><button id="mirZ"${o.mirZ?' class="on"':''}>Z</button></div></div>
+    <div class="btnrow" style="margin-top:8px;">
+      <button class="btn sec" id="delObj" style="flex:1;background:#a04432;color:#fff;border-color:#a04432;">Nesneyi Sil</button>
+      <button class="btn" id="libSave" style="flex:1;">Kütüphaneye Ekle</button>
+    </div>`;
+}
+function wireObjBody(o,body){
+  body.querySelectorAll('#oX,#oY,#oZ,#oRZ,#oS').forEach(el=>el.addEventListener('input',applyTransform));
+  body.querySelector('#oTarget').addEventListener('change',applyTransform);
+  body.querySelector('#oFace').addEventListener('change',applyTransform);
+  body.querySelector('#oAnchor').addEventListener('change',applyTransform);
+  body.querySelector('#oColor').addEventListener('input',()=>{ o.color=body.querySelector('#oColor').value; applyObjColor(o); rebuild(); });
+  ['mirX','mirY','mirZ'].forEach(k=>{ const b=body.querySelector('#'+k); b.addEventListener('click',()=>{ o[k]=!o[k]; b.classList.toggle('on',o[k]); rebuild(); }); });
+  body.querySelector('#delObj').addEventListener('click',()=>{ pushUndo(); deleteObj(o.id); });
+  body.querySelector('#libSave').addEventListener('click',()=>{ if(o._libSaved){alert('Bu nesne zaten kütüphanede kayıtlı.');return;} addToLibrary(o); });
+}
+function renderObjList(){
+  const box=document.getElementById('objList'); box.innerHTML='';
+  if(!state.objects.length){ box.innerHTML='<div class="hint2" style="opacity:.7;">Henüz nesne yok. “Dosya Seç” ile ekle.</div>'; return; }
+  state.objects.forEach(o=>{
+    const open=state.selectedObj===o.id;
+    const item=document.createElement('div'); item.className='acc'+(open?' open':'');
+    const head=document.createElement('div'); head.className='accHead';
+    head.innerHTML=`<span class="accTitle">Seçili Nesne</span><span class="accName">${o.name}</span><span class="accArrow">${open?'▾':'▸'}</span>`;
+    head.addEventListener('click',()=>{ state.selectedObj=open?null:o.id; renderObjList(); rebuild(); });
+    item.appendChild(head);
+    if(open){ const body=document.createElement('div'); body.className='accBody'; body.innerHTML=objBodyHTML(o); item.appendChild(body); wireObjBody(o,body); }
+    box.appendChild(item);
+  });
+}
+function selectObj(id){ state.selectedObj=id; renderObjList(); rebuild(); }
+function deleteObj(id){
+  const o=state.objects.find(x=>x.id===id); if(o&&o.geom)disposeObj(o.geom);
+  state.objects=state.objects.filter(x=>x.id!==id); state.dimSel.delete(id);
+  if(state.selectedObj===id){state.selectedObj=null;}
+  renderObjList(); rebuild();
+}
+function moveSubTo(s,nX,nY){
+  s.X=Math.round(nX); s.Y=Math.round(nY);
+  renderSubList(); rebuild();
+}
+function moveObjTo(o,nX,nY,nZ){
+  o.X=Math.round(nX); o.Y=Math.round(nY); if(nZ!=null)o.Z=Math.round(nZ);
+  renderObjList(); rebuild();
+}
+function applyTransform(){
+  const o=state.objects.find(x=>x.id===state.selectedObj); if(!o)return;
+  o.X=num('oX');o.Y=num('oY');o.Z=num('oZ');
+  o.rot=num('oRZ');
+  o.faceDown=document.getElementById('oFace').value;
+  o.anchor=document.getElementById('oAnchor').value;
+  o.scale=parseFloat(document.getElementById('oS').value)||1;
+  o.target=document.getElementById('oTarget').value; rebuild();
+}
+
+/* ---- Geri al (Ctrl+Z) ---- */
+const undoStack=[];
+function snapshot(){
+  return { area:{...state.area},
+    subs:state.subs.map(s=>{const c={...s}; delete c._rg; return c;}),
+    objects:state.objects.map(o=>{const c={...o}; delete c._holder; return c;}),
+    library:state.library.map(l=>({...l})),
+    selectedObj:state.selectedObj, selectedSub:state.selectedSub,
+    subId,objId,libId };
+}
+function pushUndo(){ undoStack.push(snapshot()); if(undoStack.length>60)undoStack.shift(); dirty=true; }
+function restore(snap){
+  state.area={...snap.area};
+  state.subs=snap.subs.map(s=>({...s}));
+  state.objects=snap.objects.map(o=>({...o}));
+  state.library=snap.library.map(l=>({...l}));
+  state.selectedObj=snap.selectedObj; state.selectedSub=snap.selectedSub;
+  subId=snap.subId; objId=snap.objId; libId=snap.libId;
+  document.getElementById('W').value=state.area.W; document.getElementById('L').value=state.area.L;
+  document.getElementById('H').value=state.area.H; document.getElementById('floorThk').value=state.area.floorThk||0;
+  document.getElementById('floorColor').value=state.area.floorColor||'#dfe6ee';
+  renderSubList(); renderLibList();
+  const o=state.objects.find(x=>x.id===state.selectedObj);
+  if(o){ selectObj(o.id); } else { renderObjList(); rebuild(); }
+  updateRuler();
+}
+function undo(){ if(!undoStack.length) return; restore(undoStack.pop()); }
+/* nesnenin tüm mesh/line materyallerini tek renge boyar (STL vb. renksiz gelenler için) */
+function applyObjColor(o){
+  if(!o.geom) return; const col=new THREE.Color(o.color);
+  o.geom.traverse(n=>{ if(n.material){ (Array.isArray(n.material)?n.material:[n.material]).forEach(m=>{ if(m.color) m.color.copy(col); }); } });
+}
+function firstColor(geom){ let c=null; geom.traverse(n=>{ if(!c&&n.material){ const m=Array.isArray(n.material)?n.material[0]:n.material; if(m&&m.color)c='#'+m.color.getHexString(); } }); return c||'#9fb4cc'; }
+function addObject(name,geom,target,color,keepOriginal){
+  pushUndo();
+  // görünür bir başlangıç konumu: hedef alanın ortası + küçük kaydırma
+  let dx=state.area.W/2, dy=state.area.L/2;
+  if(target!=='main'){ const rs=state.subs.find(x=>x.id==target); if(rs){ if(rs.shape==='circle'){dx=0;dy=0;} else {dx=rs.W/2;dy=rs.L/2;} } }
+  const casc=(state.objects.length%5)*300; dx+=casc; dy+=casc;
+  const o={id:objId++,name,geom,target,X:Math.round(dx),Y:Math.round(dy),Z:0,faceDown:'y-',anchor:'c',rot:0,scale:1,mirX:false,mirY:false,mirZ:false,keepOriginal:!!keepOriginal,
+    color: keepOriginal?firstColor(geom):(color||palette[(objId-2)%palette.length])};
+  if(!keepOriginal) applyObjColor(o);
+  o.geom.updateMatrixWorld(true); o.baseBox=new THREE.Box3().setFromObject(o.geom);
+  state.objects.push(o); renderObjList(); rebuild(); selectObj(o.id);
+  return o;
+}
+/* geometri grubunu, materyalleri ayrık olacak şekilde klonlar (bağımsız renk için) */
+function cloneGeomGroup(group){
+  const c=group.clone(true);
+  c.traverse(n=>{ if(n.material){ n.material=Array.isArray(n.material)?n.material.map(m=>m.clone()):n.material.clone(); } });
+  return c;
+}
+/* ---- Kütüphane ---- */
+function renderLibList(){
+  const box=document.getElementById('libList'); if(!box)return; box.innerHTML='';
+  if(!state.library.length){ box.innerHTML='<div class="hint2" style="opacity:.7">Henüz kayıt yok. Bir nesne seçip “★ Kütüphaneye Kaydet”e bas.</div>'; return; }
+  state.library.forEach(l=>{
+    const el=document.createElement('div'); el.className='item';
+    el.innerHTML=`<input type="color" value="${l.color}" title="renk" style="width:22px;height:22px;padding:0;border:none;background:none;flex:0 0 auto;">
+      <span class="nm" contenteditable="true" spellcheck="false" style="outline:none;">${l.name}</span>
+      <button class="addl" title="sahaya ekle" style="color:#7cc4ff;font-size:18px;">＋</button>
+      <button class="dell" title="sil">×</button>`;
+    const colInp=el.querySelector('input'); const nm=el.querySelector('.nm');
+    colInp.addEventListener('input',()=>{ l.color=colInp.value; saveLibraryLS(); });
+    nm.addEventListener('blur',()=>{ l.name=nm.textContent.trim()||l.name; saveLibraryLS(); });
+    el.querySelector('.addl').addEventListener('click',()=>addInstanceFromLib(l.libId));
+    el.querySelector('.dell').addEventListener('click',()=>{ state.library=state.library.filter(x=>x.libId!==l.libId); renderLibList(); saveLibraryLS(); });
+    box.appendChild(el);
+  });
+}
+function addToLibrary(o){
+  if(!o||!o.geom) return;
+  state.library.push({libId:libId++, name:o.name, color:o.color, keepOriginal:!!o.keepOriginal, geom:cloneGeomGroup(o.geom)});
+  o._libSaved=true;
+  renderLibList(); saveLibraryLS();
+}
+function addInstanceFromLib(id){
+  const l=state.library.find(x=>x.libId===id); if(!l)return;
+  const target=document.getElementById('targetArea').value;
+  const o=addObject(l.name, cloneGeomGroup(l.geom), target, l.color, l.keepOriginal);
+  if(o) o._libSaved=true;
+}
+/* ---- Kütüphane kalıcılığı (tarayıcıda saklanır) ---- */
+function saveLibraryLS(){
+  try{
+    const data=state.library.map(l=>({name:l.name,color:l.color,keepOriginal:!!l.keepOriginal,geom:l.geom.toJSON()}));
+    localStorage.setItem(LIB_KEY, JSON.stringify(data));
+  }catch(err){ console.warn('Kütüphane kaydedilemedi (boyut/limit):',err.message); }
+}
+function loadLibraryLS(){
+  try{
+    const raw=localStorage.getItem(LIB_KEY); if(!raw) return;
+    const data=JSON.parse(raw); const loader=new THREE.ObjectLoader();
+    state.library=data.map(l=>({libId:libId++,name:l.name,color:l.color,keepOriginal:!!l.keepOriginal,geom:loader.parse(l.geom)}));
+    renderLibList();
+  }catch(err){ console.warn('Kütüphane yüklenemedi:',err.message); }
+}
+function exportLibraryFile(){
+  if(!state.library.length){ alert('Kütüphane boş — kaydedilecek nesne yok.'); return; }
+  try{
+    const parts=['{"doplanlib":1,"items":['];
+    state.library.forEach((l,i)=>{ parts.push((i?',':'')+JSON.stringify({name:l.name,color:l.color,keepOriginal:!!l.keepOriginal,geom:l.geom.toJSON()})); });
+    parts.push(']}');
+    saveFile(new Blob(parts,{type:'application/octet-stream'}),'DO_Plan_kutuphane.json');
+  }catch(err){ alert('Kütüphane kaydedilemedi: '+err.message); }
+}
+function importLibraryFile(file){
+  const rd=new FileReader();
+  rd.onload=()=>{
+    try{
+      const d=JSON.parse(rd.result); const items=d.items||d; const loader=new THREE.ObjectLoader();
+      let n=0;
+      items.forEach(l=>{ if(!l||!l.geom)return; state.library.push({libId:libId++,name:l.name||('Nesne '+libId),color:l.color||'#9fb4cc',keepOriginal:!!l.keepOriginal,geom:loader.parse(l.geom)}); n++; });
+      renderLibList(); saveLibraryLS();
+      alert(n+' nesne kütüphaneye yüklendi.');
+    }catch(err){ alert('Kütüphane açılamadı: '+err.message); }
+  };
+  rd.readAsText(file);
+}
+
+/* ---------- import ---------- */
+async function loadSTEP(file){
+  const occt=await getOcct();
+  const buf=new Uint8Array(await file.arrayBuffer());
+  const res=occt.ReadStepFile(buf,null);
+  if(!res||!res.success||!res.meshes||!res.meshes.length) throw new Error('STEP okunamadı ya da içi boş.');
+  const group=new THREE.Group();
+  res.meshes.forEach(m=>{
+    const geo=new THREE.BufferGeometry();
+    geo.setAttribute('position',new THREE.Float32BufferAttribute(m.attributes.position.array,3));
+    if(m.attributes.normal) geo.setAttribute('normal',new THREE.Float32BufferAttribute(m.attributes.normal.array,3));
+    if(m.index) geo.setIndex(new THREE.Uint32BufferAttribute(m.index.array,1));
+    if(!m.attributes.normal) geo.computeVertexNormals();
+    geo.scale(S,S,S);
+    let col=0x9fb4cc; if(m.color) col=new THREE.Color(m.color[0],m.color[1],m.color[2]);
+    group.add(new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:col,metalness:.1,roughness:.7,side:THREE.DoubleSide})));
+  });
+  normalizeToCorner(group); return group;
+}
+function meshMat(col){ return new THREE.MeshStandardMaterial({color:col||0x9fb4cc,metalness:.1,roughness:.7,side:THREE.DoubleSide}); }
+/* STL — SolidWorks vb. mm varsayılır (×S). Büyük montajlar için ideal. */
+async function loadSTL(file){
+  if(!THREE.STLLoader) throw new Error('STLLoader yüklenemedi (internet?).');
+  const buf=await file.arrayBuffer();
+  const geo=new THREE.STLLoader().parse(buf);
+  geo.scale(S,S,S); if(!geo.attributes.normal) geo.computeVertexNormals();
+  const grp=new THREE.Group(); grp.add(new THREE.Mesh(geo,meshMat(0x9fb4cc)));
+  normalizeToCorner(grp); return grp;
+}
+/* OBJ — mm varsayılır (×S) */
+async function loadOBJ(file){
+  if(!THREE.OBJLoader) throw new Error('OBJLoader yüklenemedi (internet?).');
+  const text=await file.text();
+  const obj=new THREE.OBJLoader().parse(text);
+  obj.traverse(n=>{ if(n.isMesh){ n.material=meshMat(0x9fb4cc); if(n.geometry&&!n.geometry.attributes.normal)n.geometry.computeVertexNormals(); } });
+  obj.scale.set(S,S,S); obj.updateMatrixWorld(true);
+  // bake scale into a fresh group so normalizeToCorner works on world coords
+  const grp=new THREE.Group(); grp.add(obj);
+  normalizeToCorner(grp); return grp;
+}
+/* GLB/GLTF — orijinal renkleri korur. CAD çıktıları genelde mm → ×S.
+   Zaten metre ölçekli küçük modelse "Ölçek" alanından düzeltilebilir. */
+async function loadGLB(file){
+  if(!THREE.GLTFLoader) throw new Error('GLTFLoader yüklenemedi (internet?).');
+  const buf=await file.arrayBuffer();
+  const loader=new THREE.GLTFLoader();
+  const gltf=await new Promise((res,rej)=>loader.parse(buf,'',res,rej));
+  // birim tahmini: model çok büyükse (mm) ×S uygula, küçükse (metre) olduğu gibi bırak
+  const box=new THREE.Box3().setFromObject(gltf.scene);
+  const size=box.getSize(new THREE.Vector3());
+  const maxDim=Math.max(size.x,size.y,size.z);
+  const grp=new THREE.Group();
+  if(maxDim>50){ gltf.scene.scale.set(S,S,S); }  // >50 birim => mm kabul et
+  grp.add(gltf.scene);
+  normalizeToCorner(grp); return grp;
+}
+/* 3MF — SolidWorks vb. RENKLERİ KORUYARAK dışa aktarır; mm varsayılır (×S) */
+async function load3MF(file){
+  if(!THREE.ThreeMFLoader) throw new Error('3MF loader yüklenemedi (internet?).');
+  const buf=await file.arrayBuffer();
+  const obj=new THREE.ThreeMFLoader().parse(buf);
+  obj.traverse(n=>{ if(n.isMesh){ if(Array.isArray(n.material)) n.material.forEach(m=>{if(m)m.side=THREE.DoubleSide;}); else if(n.material) n.material.side=THREE.DoubleSide; if(n.geometry&&!n.geometry.attributes.normal) n.geometry.computeVertexNormals(); } });
+  const grp=new THREE.Group(); obj.scale.set(S,S,S); grp.add(obj);
+  normalizeToCorner(grp); return grp;
+}
+async function loadDXF(file){
+  const text=await file.text(); const lines=text.split(/\r\n|\r|\n/); let i=0;
+  function pairs(){const o={};while(i<lines.length){const code=lines[i].trim();const val=lines[i+1];i+=2;if(code==='0'){i-=2;break;}(o[code]=o[code]||[]).push(val);}return o;}
+  const positions=[];
+  while(i<lines.length){
+    if(lines[i].trim()==='0'){
+      const type=lines[i+1].trim(); i+=2; const d=pairs(); const g=(a,n)=>parseFloat((d[a]||[])[n]);
+      if(type==='LINE'){ positions.push(g('10',0)*S,g('20',0)*S,0, g('11',0)*S,g('21',0)*S,0); }
+      else if(type==='LWPOLYLINE'||type==='POLYLINE'){
+        const xs=(d['10']||[]).map(parseFloat), ys=(d['20']||[]).map(parseFloat);
+        for(let k=0;k<xs.length-1;k++){ positions.push(xs[k]*S,ys[k]*S,0, xs[k+1]*S,ys[k+1]*S,0); }
+      }
+    } else i++;
+  }
+  if(!positions.length) throw new Error('DXF içinde LINE/POLYLINE bulunamadı.');
+  const geo=new THREE.BufferGeometry(); geo.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));
+  const grp=new THREE.Group(); grp.add(new THREE.LineSegments(geo,new THREE.LineBasicMaterial({color:0xffd479})));
+  normalizeToCorner(grp); return grp;
+}
+function normalizeToCorner(group){
+  group.updateMatrixWorld(true);
+  const box=new THREE.Box3().setFromObject(group); if(!isFinite(box.min.x))return;
+  group.position.set(-box.min.x,-box.min.y,-box.min.z);
+}
+
+/* ---------- Proje kaydet / aç (geometri dahil) ---------- */
+function downloadText(text, filename){
+  const blob=new Blob([text],{type:'application/octet-stream'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a'); a.href=url; a.download=filename; a.target='_blank'; a.rel='noopener'; a.style.display='none';
+  document.body.appendChild(a); a.click();
+  setTimeout(()=>{ try{document.body.removeChild(a);}catch(e){} URL.revokeObjectURL(url); },2000);
+}
+async function saveFile(data, filename){
+  const blob=(data instanceof Blob)?data:new Blob([data],{type:'application/octet-stream'});
+  // Modern tarayıcı (Chrome/Edge, https/localhost): gerçek "Farklı Kaydet" penceresi
+  if(window.showSaveFilePicker){
+    try{
+      const h=await window.showSaveFilePicker({ suggestedName:filename, types:[{description:'JSON', accept:{'application/json':['.json']}}] });
+      const w=await h.createWritable(); await w.write(blob); await w.close(); return true;
+    }catch(e){ if(e && e.name==='AbortError') return false; /* desteklenmiyorsa aşağı düş */ }
+  }
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a'); a.href=url; a.download=filename; a.target='_blank'; a.rel='noopener'; a.style.display='none';
+  document.body.appendChild(a); a.click();
+  setTimeout(()=>{ try{document.body.removeChild(a);}catch(e){} URL.revokeObjectURL(url); },2000);
+  return true;
+}
+function newProject(){
+  if(dirty && !confirm('Kaydedilmemiş değişiklikler var.\nKaydetmeden YENİ boş projeye geçilsin mi?')) return;
+  state.objects.forEach(o=>o.geom&&disposeObj(o.geom));
+  state.objects=[]; state.subs=[]; state.selectedObj=null; state.selectedSub=null;
+  state.dimSel.clear(); state.dimSelSub.clear(); state.dimHide.clear(); state.measures.length=0; resetMeasure();
+  state.area={W:12000,L:7000,H:2000,Z:0,rot:0,floorThk:100,floorColor:'#dfe6ee'};
+  objId=1; subId=1;
+  document.getElementById('W').value=12000; document.getElementById('L').value=7000;
+  document.getElementById('H').value=2000; document.getElementById('floorThk').value=100;
+  document.getElementById('floorColor').value='#dfe6ee';
+  renderObjList(); renderSubList(); rebuild(); updateRuler(); updateDims(); frameView();
+  dirty=false;
+}
+async function saveProject(){
+  try{
+    let name=prompt('Proje adı:', 'DO_Plan_proje');
+    if(name===null) return; // iptal
+    name=(name.trim()||'DO_Plan_proje').replace(/[\\/:*?"<>|]/g,'_');
+    const cleanArea={...state.area};
+    const cleanSubs=state.subs.map(s=>{const c={...s}; delete c._rg; return c;});
+    // Geometriler TEK pakette: aynı (paylaşılan) geometri yalnız 1 kez yazılır -> çok daha küçük, patlamaz
+    let geomsJSON=null;
+    if(state.objects.length){
+      const cont=new THREE.Object3D();
+      state.objects.forEach((o,i)=>{ o.geom.userData.gi=i; cont.add(o.geom); });
+      try{ geomsJSON=cont.toJSON(); }
+      catch(ge){ rebuild(); alert('Geometri çok ağır, kaydedilemedi. Modeli STL/GLB olarak sadeleştirmeyi dene.'); return; }
+      rebuild(); // geomları holder'lara geri koy
+    }
+    const objectsMeta=state.objects.map((o,i)=>({gi:i,name:o.name,target:o.target,X:o.X,Y:o.Y,Z:o.Z,faceDown:o.faceDown,anchor:o.anchor,rot:o.rot,scale:o.scale,mirX:o.mirX,mirY:o.mirY,mirZ:o.mirZ,color:o.color,keepOriginal:o.keepOriginal}));
+    // Tek dev metin oluşturmadan PARÇA PARÇA birleştir (JSON sınırını aşmamak için)
+    let parts;
+    try{
+      parts=['{"doplan":2,"name":',JSON.stringify(name),
+        ',"savedAt":',JSON.stringify(new Date().toISOString()),
+        ',"area":',JSON.stringify(cleanArea),
+        ',"subs":',JSON.stringify(cleanSubs),
+        ',"objects":',JSON.stringify(objectsMeta),
+        ',"geoms":', (geomsJSON?JSON.stringify(geomsJSON):'null'),
+        ',"library":['];
+      state.library.forEach((l,i)=>{ parts.push((i?',':'')+JSON.stringify({name:l.name,color:l.color,keepOriginal:l.keepOriginal,geom:l.geom.toJSON()})); });
+      parts.push(']}');
+    }catch(se){ alert('Proje çok büyük (JSON sınırı aşıldı). Çözüm: aynı modeli kütüphaneden "+ Sahaya" ile ekleyerek tek kez sakla; veya ağır modelleri STL/GLB ile sadeleştir.'); return; }
+    const blob=new Blob(parts,{type:'application/octet-stream'});
+    const ok=await saveFile(blob, name+'.json');
+    if(ok!==false) dirty=false;
+  }catch(err){ alert('Kaydetme hatası: '+err.message); }
+}
+function loadProject(file){
+  if(!file){ alert('Dosya seçilmedi.'); return; }
+  const rd=new FileReader();
+  rd.onerror=()=>alert('Dosya okunamadı: '+file.name+'\n(Dosya çok büyük olabilir veya erişim engellendi.)');
+  rd.onload=()=>{
+    let d;
+    try{ d=JSON.parse(rd.result); }
+    catch(pe){ alert('Proje dosyası okunamadı ("'+file.name+'").\n\nOlası neden: dosya bozuk ya da çok büyük (tarayıcı metin sınırı). '+pe.message); return; }
+    if(!d || (d.doplan==null && !d.area)){ alert('Bu bir DO_Plan proje dosyası değil.\nLütfen daha önce "Projeyi Kaydet" ile oluşturduğun DO_Plan_*.json dosyasını seç.'); return; }
+    try{
+      const loader=new THREE.ObjectLoader();
+      state.objects.forEach(o=>o.geom&&disposeObj(o.geom));
+      state.objects=[]; state.library=[]; state.subs=(d.subs||[]).map(s=>{const c={...s};delete c._rg;return c;}); state.area=d.area||state.area;
+      state.selectedObj=null; state.selectedSub=null; if(state.dimSel&&state.dimSel.clear)state.dimSel.clear();
+      subId=state.subs.reduce((m,s)=>Math.max(m,s.id||0),0)+1; objId=1; libId=1;
+      (d.library||[]).forEach(l=>state.library.push({libId:libId++,name:l.name,color:l.color,keepOriginal:!!l.keepOriginal,geom:loader.parse(l.geom)}));
+      let geomByGi=null;
+      if(d.geoms){ const cont=loader.parse(d.geoms); geomByGi={}; (cont.children||[]).forEach((ch,idx)=>{ const gi=(ch.userData&&ch.userData.gi!=null)?ch.userData.gi:idx; geomByGi[gi]=ch; }); }
+      (d.objects||[]).forEach((o,idx)=>{
+        let geom;
+        if(geomByGi) geom=geomByGi[o.gi!=null?o.gi:idx] || new THREE.Group();
+        else if(o.geom) geom=loader.parse(o.geom);
+        else geom=new THREE.Group();
+        const obj={id:objId++,name:o.name,geom,target:o.target,X:o.X,Y:o.Y,Z:o.Z,faceDown:o.faceDown||'z-',anchor:o.anchor||'bl',rot:o.rot||0,scale:o.scale||1,mirX:!!o.mirX,mirY:!!o.mirY,mirZ:!!o.mirZ,color:o.color,keepOriginal:!!o.keepOriginal};
+        if(!obj.keepOriginal) applyObjColor(obj); obj.geom.updateMatrixWorld(true); obj.baseBox=new THREE.Box3().setFromObject(obj.geom); state.objects.push(obj); });
+      document.getElementById('W').value=state.area.W; document.getElementById('L').value=state.area.L;
+      document.getElementById('H').value=state.area.H; document.getElementById('floorThk').value=state.area.floorThk||0;
+      document.getElementById('floorColor').value=state.area.floorColor||'#dfe6ee';
+      renderSubList(); renderObjList(); renderLibList(); rebuild(); updateRuler(); frameView(); dirty=false;
+    }catch(err){ alert('Proje açılamadı: '+err.message); }
+  };
+  rd.readAsText(file);
+}
+
+/* ---------- PDF çıktısı ---------- */
+function exportPDF(){
+  const ns=window.jspdf; if(!ns||!ns.jsPDF){ alert('PDF kütüphanesi (jsPDF) yüklenemedi — internet gerekir.'); return; }
+  renderer.render(scene,camera); const img3d=renderer.domElement.toDataURL('image/png');
+  const oldPos=camera.position.clone(), oldUp=camera.up.clone(), oldTgt=controls.target.clone();
+  const a=state.area, W=a.W*S,L=a.L*S,Z=a.Z*S, cx=W/2,cy=L/2;
+  // üstten görünüm: ölçü/cetvel kenar payını da içine alacak şekilde çerçevele
+  const margin=(state.dimMode!=='off')?2.8:(state.showRuler?0.6:0.4);
+  const extW=W+2*margin, extL=L+2*margin;
+  const fov=camera.fov*Math.PI/180, asp=camera.aspect||1;
+  const dV=extL/(2*Math.tan(fov/2)), dH=extW/(2*Math.tan(fov/2)*asp);
+  const dist=Math.max(dV,dH)*1.06;
+  camera.up.set(0,1,0); camera.position.set(cx,cy,Z+dist); controls.target.set(cx,cy,Z); controls.update();
+  renderer.render(scene,camera); const imgTop=renderer.domElement.toDataURL('image/png');
+  camera.up.copy(oldUp); camera.position.copy(oldPos); controls.target.copy(oldTgt); controls.update(); renderer.render(scene,camera);
+
+  const {jsPDF}=ns; const doc=new jsPDF({orientation:'landscape',unit:'mm',format:'a4'});
+  const pw=doc.internal.pageSize.getWidth(), ph=doc.internal.pageSize.getHeight();
+  doc.setFontSize(18); doc.setTextColor(30); doc.text('DO_Plan  -  Yerlesim Plani',12,15);
+  doc.setFontSize(10); doc.setTextColor(90);
+  const areaTxt=(a.H>0?`${a.W} x ${a.L} x ${a.H} mm`:`${a.W} x ${a.L} mm`)+(a.Z>0?`  -  zemin +${a.Z} mm`:'');
+  doc.text('Alan: '+areaTxt+'      Tarih: '+new Date().toLocaleString(),12,22);
+  const cw=renderer.domElement.width, chh=renderer.domElement.height, ar=chh/cw;
+  const iw=(pw-32)/2; let ih=iw*ar; if(ih>ph-45){ih=ph-45;}
+  doc.setFontSize(11); doc.setTextColor(30);
+  doc.text('3B Gorunum',12,30); doc.text('Ustten Gorunum',12+iw+8,30);
+  doc.addImage(img3d,'PNG',12,33,iw,ih); doc.addImage(imgTop,'PNG',12+iw+8,33,iw,ih);
+  doc.addPage(); let y=16; doc.setFontSize(14); doc.setTextColor(30); doc.text('Odalar ve Nesneler',12,y); y+=9;
+  doc.setFontSize(10); doc.setTextColor(60); doc.text('ODALAR:',12,y); y+=6;
+  if(!state.subs.length){ doc.text('  -',14,y); y+=6; }
+  state.subs.forEach(s=>{ doc.text(`  - ${s.name}: ${s.W}x${s.L}${s.H?('x'+s.H):''} mm  @(${s.X}, ${s.Y})  ${s.rot?('don '+s.rot+' derece'):''}`,14,y); y+=6; if(y>ph-14){doc.addPage();y=16;} });
+  y+=4; doc.text('NESNELER:',12,y); y+=6;
+  if(!state.objects.length){ doc.text('  -',14,y); y+=6; }
+  state.objects.forEach(o=>{ const t=o.target==='main'?'Ana Alan':((state.subs.find(s=>s.id==o.target)||{}).name||'?'); doc.text(`  - ${o.name} [${t}]  @(${o.X}, ${o.Y}, ${o.Z}) mm  olcek x${o.scale}`,14,y); y+=6; if(y>ph-14){doc.addPage();y=16;} });
+  doc.save('DO_Plan_plan.pdf');
+}
+
+/* ---------- wire UI controls ---------- */
+function wireControls(){
+  document.getElementById('buildArea').addEventListener('click',()=>{
+    pushUndo();
+    state.area.W=Math.max(1,num('W'));state.area.L=Math.max(1,num('L'));
+    state.area.H=Math.max(0,num('H'));
+    state.area.floorThk=Math.max(0,num('floorThk'));
+    state.area.floorColor=document.getElementById('floorColor').value; rebuild();updateRuler();frameView();
+  });
+  // Panel aç/kapa (1,2,3)
+  function collapser(headerId, bodyId, toggleId){
+    document.getElementById(headerId).addEventListener('click',()=>{
+      const b=document.getElementById(bodyId); const open=b.style.display==='none';
+      b.style.display=open?'block':'none'; document.getElementById(toggleId).textContent=open?'▾':'▸';
+    });
+  }
+  collapser('areaHeader','areaBody','areaToggle');
+  collapser('subHeader','subBody','subToggle');
+  collapser('matHeader','matBody','matToggle');
+  collapser('libHeader','libBody','libToggle');
+  document.getElementById('libLoadBtn').addEventListener('click',(e)=>{e.stopPropagation();document.getElementById('libInput').click();});
+  document.getElementById('libInput').addEventListener('change',e=>{const f=e.target.files[0];if(f)importLibraryFile(f);e.target.value='';});
+  document.getElementById('libSaveFile').addEventListener('click',exportLibraryFile);
+  document.getElementById('addSub').addEventListener('click',()=>{
+    pushUndo();
+    const s={id:subId++, name:'Alan '+subId, shape:'rect', W:3000,L:3000,D:3000,H:0,Z:0,X:0,Y:0,rot:0,
+      color:palette[state.subs.length%palette.length], opacity:0.35};
+    state.subs.push(s); state.selectedSub=s.id;
+    renderSubList(); rebuild();
+  });
+  document.getElementById('topReset').addEventListener('click',frameView);
+  document.querySelectorAll('.views button').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.view)));
+  function setPanel(collapsed){
+    document.getElementById('app').classList.toggle('collapsed',collapsed);
+    document.getElementById('topPanel').textContent=collapsed?'▶ Panel':'◀ Panel';
+    document.getElementById('reopenTab').style.display=collapsed?'flex':'none';
+    onResize(); requestAnimationFrame(onResize);
+  }
+  document.getElementById('topPanel').addEventListener('click',()=>setPanel(!document.getElementById('app').classList.contains('collapsed')));
+  document.getElementById('reopenTab').addEventListener('click',()=>setPanel(false));
+  function tbtnActive(b,on){ if(!b)return; b.style.background=on?'var(--accent)':''; b.style.color=on?'#04121f':''; b.style.borderColor=on?'var(--accent)':''; b.style.fontWeight=on?'700':''; }
+  const gridBtn=document.getElementById('topGrid'); tbtnActive(gridBtn,state.showGrid);
+  gridBtn.addEventListener('click',()=>{state.showGrid=!state.showGrid;tbtnActive(gridBtn,state.showGrid);rebuild();});
+  document.getElementById('topRuler').addEventListener('click',()=>{ state.showRuler=!state.showRuler; updateRuler(); });
+  function renderDimMenu(){
+    const menu=document.getElementById('dimMenu'); menu.innerHTML='';
+    [['off','Kapalı',''],['all','Tümü','#3da9fc'],['sel','Seçili','#e0873a']].forEach(([mode,label,color])=>{
+      const b=document.createElement('button'); b.textContent=label;
+      if(state.dimMode===mode){ b.style.background=color||'var(--panel2)'; b.style.color=color?'#04121f':'var(--txt)'; b.style.fontWeight='700'; b.style.borderColor=color||'var(--line)'; }
+      b.addEventListener('click',(e)=>{ e.stopPropagation(); const prev=state.dimMode; state.dimMode=mode;
+        state.dimHide.clear(); // mod seçilince gizlenen ölçüler geri gelir
+        if(mode!=='sel'){ state.dimSel.clear(); state.dimSelSub.clear(); }
+        if(mode!=='point'){ state.measures.length=0; resetMeasure(); }
+        if(mode==='point' && prev!=='point'){ savedView={pos:camera.position.clone(),up:camera.up.clone(),tgt:controls.target.clone()}; setView('top'); }
+        else if(mode!=='point' && prev==='point') restoreView();
+        updateDims(); renderDimMenu(); });
+      menu.appendChild(b);
+    });
+  }
+  document.getElementById('topDim').addEventListener('click',(e)=>{ e.stopPropagation();
+    const menu=document.getElementById('dimMenu');
+    if(menu.style.display==='block'){ menu.style.display='none'; return; }
+    const r=e.currentTarget.getBoundingClientRect(); menu.style.left=r.left+'px'; menu.style.top=(r.bottom+4)+'px';
+    renderDimMenu(); menu.style.display='block';
+  });
+  document.addEventListener('click',(e)=>{ const menu=document.getElementById('dimMenu'); const btn=document.getElementById('topDim'); if(menu.style.display==='block' && !menu.contains(e.target) && !btn.contains(e.target)) menu.style.display='none'; });
+  document.getElementById('topHome').addEventListener('click',()=>window.DOPlanHome());
+  document.getElementById('topSave').addEventListener('click',saveProject);
+  document.getElementById('topNew').addEventListener('click',newProject);
+  window.addEventListener('beforeunload',e=>{ if(dirty){ e.preventDefault(); e.returnValue=''; return ''; } });
+  document.getElementById('topOpen').addEventListener('click',()=>document.getElementById('projInput').click());
+  document.getElementById('projInput').addEventListener('change',e=>{const f=e.target.files[0];if(f)loadProject(f);e.target.value='';});
+  document.getElementById('topPDF').addEventListener('click',exportPDF);
+  window.addEventListener('keydown',e=>{ const k=(e.key||'').toLowerCase(); if((e.ctrlKey||e.metaKey)&&k==='z'){ const t=e.target; if(t&&/^(INPUT|SELECT|TEXTAREA)$/.test(t.tagName))return; e.preventDefault(); undo(); } else if(e.key==='Escape' && state.dimMode==='point'){ resetMeasure(); dragTip.style.display='none'; updateDims(); } });
+
+  document.getElementById('importBtn').addEventListener('click',(e)=>{e.stopPropagation();document.getElementById('fileInput').click();});
+  document.getElementById('fileInput').addEventListener('change',async(e)=>{
+    const f=e.target.files[0]; if(!f)return;
+    const target=document.getElementById('targetArea').value;
+    const ext=f.name.split('.').pop().toLowerCase();
+    const loading=document.getElementById('loading'); const ltxt=document.getElementById('loadingTxt');
+    const mb=f.size/1048576;
+    if((ext==='step'||ext==='stp') && mb>20){
+      if(!confirm('Bu STEP dosyası çok büyük ('+mb.toFixed(0)+' MB). Tarayıcıda STEP okuyucu bu boyutta donabilir veya bellek yetmeyebilir.\n\nÖneri: SolidWorks\'te "Farklı Kaydet → STL veya GLB/glTF" ile kaydedip onu ekle (çok daha hızlı).\n\nYine de STEP\'i denemek ister misin?')) { e.target.value=''; return; }
+    }
+    loading.style.display='flex';
+    try{
+      let group; const keepColor=(ext==='glb'||ext==='gltf'||ext==='3mf'||ext==='step'||ext==='stp');
+      if(ext==='step'||ext==='stp'){ ltxt.textContent='STEP okunuyor (OpenCASCADE)… büyük dosyalarda uzun sürebilir'; group=await loadSTEP(f); }
+      else if(ext==='stl'){ ltxt.textContent='STL okunuyor…'; group=await loadSTL(f); }
+      else if(ext==='obj'){ ltxt.textContent='OBJ okunuyor…'; group=await loadOBJ(f); }
+      else if(ext==='glb'||ext==='gltf'){ ltxt.textContent='GLB/GLTF okunuyor…'; group=await loadGLB(f); }
+      else if(ext==='3mf'){ ltxt.textContent='3MF okunuyor (renkli)…'; group=await load3MF(f); }
+      else if(ext==='dxf'){ ltxt.textContent='DXF okunuyor…'; group=await loadDXF(f); }
+      else throw new Error('Desteklenmeyen format: .'+ext);
+      addObject(f.name,group,target,null,keepColor);
+    }catch(err){ alert('İçe aktarma hatası: '+err.message); }
+    finally{ loading.style.display='none'; e.target.value=''; }
+  });
+
+  const canvas=document.getElementById('view'); const dragTip=document.getElementById('dragTip');
+  let downXY=null, drag=null, moved=false;
+  function setMouse(e){ const r=canvas.getBoundingClientRect(); mouse.x=((e.clientX-r.left)/r.width)*2-1; mouse.y=-((e.clientY-r.top)/r.height)*2+1; }
+  function pickAny(e){ setMouse(e); raycaster.setFromCamera(mouse,camera);
+    const hits=raycaster.intersectObjects(worldGroup.children,true);
+    for(const h of hits){ let n=h.object; while(n){ if(n.userData&&n.userData.objId!=null){ return {kind:'obj',id:n.userData.objId,point:h.point}; } if(n.userData&&n.userData.subId!=null){ return {kind:'sub',id:n.userData.subId,point:h.point}; } n=n.parent; } }
+    return null; }
+  function dragParent(){ if(!drag)return null; const it=drag.item; const sub=(drag.kind==='sub')||(drag.kind==='rot'&&drag.isSub); return sub ? (it._rg&&it._rg.parent) : (it._holder&&it._holder.parent); }
+  const floorPt=(e)=>{ setMouse(e); raycaster.setFromCamera(mouse,camera); const plane=new THREE.Plane(new THREE.Vector3(0,0,1), -(state.area.Z*S)); const pt=new THREE.Vector3(); return raycaster.ray.intersectPlane(plane,pt)?pt:null; };
+  canvas.addEventListener('pointerdown',e=>{
+    downXY=[e.clientX,e.clientY]; moved=false; drag=null;
+    if(state.dimMode==='point') return; // nokta seçimi pointerup'ta; sürükleme = görünümü döndür
+    if(!state.moveMode && !state.rotateMode) return; // mod kapalı: seçim pointerup'ta, sürükleme = orbit
+    const hit=pickAny(e); if(!hit) return;
+    controls.enabled=false;
+    if(hit.kind==='obj'){
+      const o=state.objects.find(x=>x.id===hit.id); if(!o)return;
+      if(state.selectedObj!==o.id){ selectObj(o.id); return; }
+      const par=o._holder.parent; par.updateWorldMatrix(true,false); const hl=par.worldToLocal(hit.point.clone());
+      if(state.rotateMode) drag={kind:'rot',item:o,isSub:false,pivotX:o.X*S,pivotY:o.Y*S,startRot:o.rot||0,startAng:null,planeZ:(state.area.Z*S)+(o.Z*S),undone:false};
+      else drag={kind:'obj',item:o,offx:o.X*S-hl.x,offy:o.Y*S-hl.y,planeZ:(state.area.Z*S)+(o.Z*S),undone:false};
+    } else {
+      const s=state.subs.find(x=>x.id===hit.id); if(!s)return;
+      if(state.selectedSub!==s.id){ state.selectedSub=s.id; renderSubList(); rebuild(); return; }
+      const par=s._rg.parent; par.updateWorldMatrix(true,false); const hl=par.worldToLocal(hit.point.clone());
+      if(state.rotateMode) drag={kind:'rot',item:s,isSub:true,pivotX:s.X*S,pivotY:s.Y*S,startRot:s.rot||0,startAng:null,planeZ:(state.area.Z*S)+((s.Z||0)*S),undone:false};
+      else drag={kind:'sub',item:s,offx:s.X*S-hl.x,offy:s.Y*S-hl.y,planeZ:(state.area.Z*S)+((s.Z||0)*S),undone:false};
+    }
+  });
+  canvas.addEventListener('pointermove',e=>{
+    if(state.dimMode==='point'){
+      let q=snapScreen(e.clientX,e.clientY); if(!q){ const fp=floorPt(e); q=fp?{x:fp.x,y:fp.y,snapped:false}:null; }
+      if(q){ measure.hx=q.x; measure.hy=q.y; measure.hsnap=q.snapped; if(measure.p1){ measure.mx=q.x; measure.my=q.y; } }
+      let msg;
+      if(!measure.p1){ msg = measure.hsnap ? '● Nokta yakalandı — tıkla' : 'İmleci kenara/köşeye yaklaştır'; }
+      else { const d=Math.round((measure.p2?Math.hypot(measure.p2.x-measure.p1.x,measure.p2.y-measure.p1.y):Math.hypot(measure.hx-measure.p1.x,measure.hy-measure.p1.y))/S);
+             msg = (measure.p2?'Yöne çek → sağ tık ONAYLA · ':'2. noktayı seç · ')+d+' mm'; }
+      dragTip.style.display='block'; dragTip.style.left=(e.clientX+16)+'px'; dragTip.style.top=(e.clientY+16)+'px'; dragTip.innerHTML=msg;
+      updateDims(); return;
+    }
+    if(downXY && Math.hypot(e.clientX-downXY[0],e.clientY-downXY[1])>4) moved=true;
+    if(!drag||!downXY||!moved) return;
+    if(!drag.undone){ pushUndo(); drag.undone=true; }
+    setMouse(e); raycaster.setFromCamera(mouse,camera);
+    const plane=new THREE.Plane(new THREE.Vector3(0,0,1), -drag.planeZ); const pt=new THREE.Vector3();
+    const par=dragParent(); if(!par) return;
+    if(raycaster.ray.intersectPlane(plane,pt)){
+      par.updateWorldMatrix(true,false); const loc=par.worldToLocal(pt.clone());
+      let it=drag.item;
+      if(drag.kind==='rot'){
+        const ang=Math.atan2(loc.y-drag.pivotY, loc.x-drag.pivotX)*180/Math.PI;
+        if(drag.startAng===null) drag.startAng=ang;
+        let nr=drag.startRot + (ang-drag.startAng);
+        nr=((Math.round(nr/5)*5)%360+360)%360;  // 5° kaba, 0-359
+        it.rot=nr; if(drag.isSub){ renderSubList(); } else { renderObjList(); } rebuild();
+        dragTip.style.display='block'; dragTip.style.left=(e.clientX+14)+'px'; dragTip.style.top=(e.clientY+14)+'px';
+        dragTip.innerHTML=`Açı: ${nr}°`;
+      } else {
+        const nX=(loc.x+drag.offx)/S, nY=(loc.y+drag.offy)/S; let label;
+        if(drag.kind==='obj'){ moveObjTo(it,nX,nY); label=(it.target==='main'?'Ana':((state.subs.find(s=>s.id==it.target)||{}).name||'?')); }
+        else { moveSubTo(it,nX,nY); label='Oda: '+it.name; }
+        dragTip.style.display='block'; dragTip.style.left=(e.clientX+14)+'px'; dragTip.style.top=(e.clientY+14)+'px';
+        dragTip.innerHTML=`[${label}]  X: ${Math.round(it.X)}  Y: ${Math.round(it.Y)} mm`;
+      }
+    }
+  });
+  canvas.addEventListener('pointerup',e=>{
+    if(state.dimMode==='point'){
+      if(moved) return; if(e.button!==0) return;
+      let q=snapScreen(e.clientX,e.clientY); if(!q){ const fp=floorPt(e); q=fp?{x:fp.x,y:fp.y}:null; }
+      if(!q) return;
+      if(!measure.p1){ measure.p1={x:q.x,y:q.y}; measure.mx=q.x; measure.my=q.y; }
+      else if(!measure.p2){ measure.p2={x:q.x,y:q.y}; measure.mx=q.x; measure.my=q.y; }
+      else { confirmMeasure(); }
+      updateDims(); return;
+    }
+    if(state.moveMode || state.rotateMode || moved || !downXY) return;
+    // Ölçü kaldırma: TÜMÜ/SEÇİLİ modunda bir ölçü etiketine tıklarsan o ölçü gizlenir
+    if(state.dimMode==='all' || state.dimMode==='sel'){ const dk=dimHitTest(e.clientX,e.clientY); if(dk){ state.dimHide.add(dk); updateDims(); return; } }
+    const hit=pickAny(e);
+    // Seçili ölçü modu: tıkladıkça birikerek çoklu seçim (aç/kapa)
+    if(state.dimMode==='sel' && hit){
+      if(hit.kind==='obj'){ if(state.dimSel.has(hit.id))state.dimSel.delete(hit.id); else state.dimSel.add(hit.id); selectObj(hit.id); }
+      else { if(state.dimSelSub.has(hit.id))state.dimSelSub.delete(hit.id); else state.dimSelSub.add(hit.id); state.selectedSub=hit.id; renderSubList(); }
+      updateDims(); return;
+    }
+    if(hit){ if(hit.kind==='obj') selectObj(hit.id); else { state.selectedSub=hit.id; renderSubList(); rebuild(); } }
+    else { state.selectedObj=null; state.selectedSub=null; renderObjList(); renderSubList(); rebuild(); }
+  });
+  window.addEventListener('pointerup',()=>{ drag=null; downXY=null; moved=false; if(controls)controls.enabled=true; if(state.dimMode!=='point') dragTip.style.display='none'; });
+  canvas.addEventListener('contextmenu',e=>{ if(state.dimMode==='point'){ e.preventDefault(); if(measure.p1&&measure.p2) confirmMeasure(); else resetMeasure(); updateDims(); } });
+  function setModes(mv,rt){
+    state.moveMode=mv; state.rotateMode=rt;
+    const mb=document.getElementById('topMove'), rb=document.getElementById('topRotate');
+    mb.textContent=mv?'🖐 Taşı: Açık':'🔒 Taşı: Kapalı'; mb.style.background=mv?'var(--accent)':''; mb.style.color=mv?'#04121f':''; mb.style.borderColor=mv?'var(--accent)':''; mb.style.fontWeight=mv?'700':'';
+    rb.textContent=rt?'🔄 Çevir: Açık':'🔄 Çevir: Kapalı'; rb.style.background=rt?'#e0873a':''; rb.style.color=rt?'#04121f':''; rb.style.borderColor=rt?'#e0873a':''; rb.style.fontWeight=rt?'700':'';
+  }
+  document.getElementById('topMove').addEventListener('click',()=>setModes(!state.moveMode,false));
+  document.getElementById('topRotate').addEventListener('click',()=>setModes(false,!state.rotateMode));
+}
+function onResize(){const m=document.querySelector('main');if(!m||!renderer)return;const w=m.clientWidth,h=m.clientHeight;if(w<2||h<2)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();renderer.render(scene,camera);}
+window.addEventListener('resize',onResize);
+
+/* expose init; if user already pressed start, run now */
+window.DOPlanInit=init;
+if(window.__doplanPending){ init(); }
+</script>
+</body>
+</html>
