@@ -1,84 +1,28 @@
 <!doctype html>
 <html lang="tr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DO_Plan — Yerleşim Planlayıcı</title>
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<style>
-  * { box-sizing: border-box; }
-  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px;
-    font-family: Inter, 'Segoe UI', system-ui, sans-serif; color: #172033;
-    background: radial-gradient(1200px 600px at 20% -10%, #dbeafe 0%, transparent 60%), radial-gradient(900px 500px at 110% 110%, #e0e7ff 0%, transparent 55%), #f5f7fb; }
-  .wrap { width: 100%; max-width: 860px; }
-  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
-  .brand b { font-size: 28px; letter-spacing: -.02em; }
-  .sub { color: #64748b; margin: 0 0 28px 54px; }
-  .cards { display: grid; grid-template-columns: 1.35fr 1fr; gap: 18px; }
-  a.card { position: relative; display: flex; flex-direction: column; gap: 10px; padding: 24px; border-radius: 18px; text-decoration: none; color: inherit;
-    background: #fff; border: 1px solid #e2e8f0; box-shadow: 0 8px 24px rgba(15,23,42,.06); transition: transform .15s, box-shadow .15s, border-color .15s; }
-  a.card:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(15,23,42,.12); border-color: #93c5fd; }
-  a.card.main { background: linear-gradient(160deg, #1f6feb 0%, #1e40af 100%); color: #fff; border: 0; }
-  a.card.main:hover { box-shadow: 0 18px 40px rgba(31,111,235,.35); }
-  .tag { align-self: flex-start; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,.2); }
-  .card:not(.main) .tag { background: #f1f5f9; color: #64748b; }
-  .card h2 { margin: 0; font-size: 24px; }
-  .card p { margin: 0; line-height: 1.5; opacity: .9; font-size: 14px; }
-  .card ul { margin: 2px 0 0; padding-left: 18px; font-size: 13.5px; line-height: 1.7; opacity: .92; }
-  .go { margin-top: auto; padding-top: 8px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
-  .main .go { font-size: 16px; }
-  .auto { margin-top: 18px; text-align: center; color: #64748b; font-size: 13px; min-height: 20px; }
-  .auto button { border: 0; background: none; color: #1f6feb; font: inherit; font-weight: 600; cursor: pointer; text-decoration: underline; }
-  footer { margin-top: 22px; text-align: center; color: #94a3b8; font-size: 12px; }
-  @media (max-width: 720px) { .cards { grid-template-columns: 1fr; } .sub { margin-left: 0; } }
-</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DO_Plan</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 29 9v14l-13 7-13-7V9z' fill='%231f6feb'/%3E%3Cpath d='M16 2 29 9 16 16 3 9z' fill='%2360a5fa'/%3E%3Cpath d='M16 16v14l13-7V9z' fill='%231e40af'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 </head>
 <body>
-<div class="wrap">
-  <div class="brand">
-    <svg width="42" height="42" viewBox="0 0 32 32"><path d="M16 2 29 9v14l-13 7-13-7V9z" fill="#1f6feb"/><path d="M16 2 29 9 16 16 3 9z" fill="#60a5fa"/><path d="M16 16v14l13-7V9z" fill="#1e40af"/></svg>
-    <b>DO_Plan</b>
+  <div id="app">
+    <header id="top"></header>
+    <aside id="left"></aside>
+    <aside id="insp"><div id="pop"></div></aside>
+    <main id="stage">
+      <div id="v2d" class="view"><canvas id="cv2d"></canvas></div>
+      <div id="v3d" class="view"></div>
+      <div id="toolbar" class="float"></div>
+      <div id="hint" class="float"></div>
+      <div id="warn"></div>
+    </main>
   </div>
-  <p class="sub">Fabrika ve fuar yerleşim planlayıcı · Yılmaz Machine</p>
-
-  <div class="cards">
-    <a class="card main" href="v2/" id="v2">
-      <span class="tag">★ Güncel sürüm · Önerilen</span>
-      <h2>DO_Plan v2</h2>
-      <p>Yeni nesil 2D / 3D yerleşim planlayıcı.</p>
-      <ul>
-        <li>Gerçek 3D makine modelleri ve ürün fotoğrafları</li>
-        <li>Duvar, çit, kapı, kolon ızgarası, konteyner</li>
-        <li>Otomatik ölçülendirme ve PDF rapor</li>
-        <li>Türkçe · English · Русский · Español</li>
-      </ul>
-      <span class="go">Aç →</span>
-    </a>
-    <a class="card" href="v1/" id="v1">
-      <span class="tag">Önceki sürüm</span>
-      <h2>DO_Plan v1</h2>
-      <p>İlk sürüm. Eski proje ve kütüphane dosyaları için geçici olarak duruyor.</p>
-      <span class="go">Aç →</span>
-    </a>
-  </div>
-
-  <div class="auto" id="auto"></div>
-  <footer>Kurulum gerekmez · Tarayıcıda çalışır · Chrome veya Edge önerilir</footer>
-</div>
-<script>
-  // Varsayılan: birkaç saniye içinde seçim yapılmazsa güncel sürüm (v2) açılır
-  var n = 6, el = document.getElementById('auto'), timer;
-  function stop() { clearInterval(timer); el.textContent = ''; }
-  function tick() {
-    if (n <= 0) { clearInterval(timer); location.href = 'v2/'; return; }
-    el.innerHTML = 'Güncel sürüm <b>' + n + '</b> sn içinde açılacak · <button type="button" id="cancel">burada kal</button>';
-    document.getElementById('cancel').onclick = stop;
-    n--;
-  }
-  tick(); timer = setInterval(tick, 1000);
-  ['mousemove', 'keydown', 'touchstart', 'wheel'].forEach(function (e) { window.addEventListener(e, stop, { once: true }); });
-</script>
+  <div id="modal"></div>
+  <div id="toast"></div>
+  <script type="module" src="/src/main.js"></script>
 </body>
 </html>
